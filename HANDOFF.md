@@ -26,12 +26,13 @@ Static, multi-page sales mockup. Every page is `noindex, nofollow`, and `robots.
 - 150 photos exist; many products (mostly small deep cycle and motorcycle sizes) have none and show a battery outline.
 
 ## Placeholders and open items
-Still placeholders (dashed chips on the site):
+Still placeholders (dashed chips on the site: hours, recycling partner, WhatsApp, payment methods, Bonaire terms):
 1. Bonaire opening hours ("Bonaire hours to confirm"). Do NOT reuse Curaçao hours (Mon to Fri 08:00 to 18:00, Sat 08:30 to 17:00).
 2. Bonaire recycling partner ("Bonaire recycling partner to confirm"). Green Force is only confirmed for Curaçao.
 To confirm with the client:
-3. WhatsApp is not confirmed on +599 701 5759. The button reads "Call or WhatsApp" and links to wa.me/5997015759. The form's "Send by WhatsApp link" uses the same number. Edit `CONFIG` in `js/contact.js` if it changes.
-4. Payment methods (Visa, Mastercard, PayPal, bank transfer), free test, trade-in and fleet rates come from the Curaçao site. Confirm they apply on Bonaire.
+3. WhatsApp is not confirmed on +599 701 5759. The main button is `tel:` ("Call +599 701 5759") and WhatsApp shows only as a dashed chip "WhatsApp to confirm". The contact form sends by mailto to info@bsc-bonaire.com (`CONFIG` in `js/contact.js`).
+4. Payment methods: the Curaçao site accepts Visa, Mastercard, PayPal and bank transfer. Not shown as Bonaire fact. Dashed chip "Payment methods to confirm" on contact, about and FAQ.
+4b. Free test, trade-in and fleet rates are shown as Battery Solutions Caribbean offers, each with a chip "Bonaire terms to confirm".
 5. Domain. JSON-LD has no `url` or `image`. The commented-out Odoo chat script on the Curaçao page mentions odoo.bsc-bonaire.com, so a bsc-bonaire domain may exist (email uses it).
 6. The Facebook review stat is shown on home and contact only as "92% recommend on Facebook (10 reviews)". No quotes.
 7. Do not use "BSC Bonaire, Kaya Londres 22". That is an unrelated pool company.

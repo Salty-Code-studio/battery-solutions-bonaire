@@ -85,7 +85,7 @@ def cat_page(c):
             facet_count[f] = facet_count.get(f, 0) + 1
     facets = [f for f, _ in sorted(facet_count.items(), key=lambda kv: -kv[1])]
     chips_f = ''
-    if len(facets) > 1:
+    if facets:
         chips_f = '<div class="chips" role="group" aria-label="Filter by type"><span class="count" style="align-self:center;margin-right:4px">Type</span><button class="chip" type="button" data-facet="" aria-pressed="true">All</button>' + ''.join(
             f'<button class="chip" type="button" data-facet="{E(f)}" aria-pressed="false">{E(f)}</button>' for f in facets) + '</div>'
     chips_b = ''
@@ -123,7 +123,7 @@ def cat_page(c):
 <p class="note-box">This is the range from our Caribbean catalogue. Ask us what is on the shelf in Bonaire, and we can order what is not listed. <a href="../contact.html#form">Ask us</a></p>
 </div></section>
 <section class="section dark halftone"><div class="wrap split wide-left">
-<div><h2>Not sure which one fits?</h2><p class="lede">Answer three quick questions. Or bring the old battery in and we test it free.</p></div>
+<div><h2>Not sure which one fits?</h2><p class="lede">Answer two quick questions. Or bring the old battery in and we test it free.</p></div>
 <div class="btn-row" style="align-self:center"><a class="btn btn-volt" href="../battery-finder.html">Open the battery finder</a><a class="btn btn-line" href="../free-battery-test.html">Free battery test</a></div>
 </div></section>'''
     page(f'batteries/{c["slug"]}.html', c['title'], c['desc'], body, current='batteries/index.html', js=('site.js', 'catalog.js'))
@@ -155,12 +155,12 @@ page('batteries/index.html', 'Batteries on Bonaire | Car, Boat, Solar, Scooter, 
 
 # ---------------------------------------------------------------- FAQ data
 FAQ = [
-    ('General', 'Where are you located?', 'Find us at ' + addr() + ' Our Curaçao showroom is at Orionweg 5, Kaya A, Zeelandia.', 'location address map place city find', None),
+    ('General', 'Where are you located?', 'Find us at ' + addr() + ' Our Curaçao showroom is at Orionweg 5, Kaya A, Zeelandia.', 'location address map place city find', 'You can find us at Kaya Rotterdam 22, Kralendijk, Bonaire.'),
     ('General', 'What are your opening hours?', 'Our Bonaire opening hours are to be confirmed. ' + ph('Bonaire hours to confirm'), 'hours time closing weekends saturdays sundays open', None),
-    ('General', 'How can I get in touch with you?', 'Use the <a href="contact.html#form">contact form</a>, send us an email at ' + email() + ', or call or WhatsApp us on ' + phone() + ' You can also reach us on <a href="' + FB + '">Facebook</a>.', 'mail telephone phone email whatsapp get in touch contact', None),
-    ('Sales and billing', 'Do you offer bulk discounts?', 'Yes. We offer special rates for bulk orders, fleet operators and commercial clients. Please contact our sales team for more information. See <a href="fleet-commercial.html">fleet and commercial</a>.',
+    ('General', 'How can I get in touch with you?', 'Use the <a href="contact.html#form">contact form</a>, send us an email at ' + email() + ', or call or WhatsApp us on ' + phone() + ' You can also reach us on <a href="' + FB + '">Facebook</a>.', 'mail telephone phone email whatsapp get in touch contact', 'Use the contact form, send us an email at info@bsc-bonaire.com, or call +599 701 5759.'),
+    ('Sales and billing', 'Do you offer bulk discounts?', 'Yes. We offer special rates for bulk orders, fleet operators and commercial clients. Please contact our sales team for more information.',
      'wholesale volume cheap deal discount offer bulk fleet', 'Yes. We offer special rates for bulk orders, fleet operators and commercial clients. Please contact our sales team for more information.'),
-    ('Sales and billing', 'What payment methods do you accept?', 'We accept Visa, Mastercard, PayPal and direct bank transfer.', 'credit card paypal wire transfer payment money visa mastercard', 'We accept Visa, Mastercard, PayPal and direct bank transfer.'),
+    ('Sales and billing', 'What payment methods do you accept?', ph('Payment methods to confirm'), 'credit card paypal wire transfer payment money visa mastercard', None),
     ('Sales and billing', 'Can I order a product that is not listed on the site?', 'Yes. Get in touch through email, our contact form or by phone. We will get back to you as soon as possible.', 'order listed special order not listed', 'Yes. Get in touch through email, our contact form or by phone. We will get back to you as soon as possible.'),
     ('Sales and billing', 'Do you test batteries for free?', 'Yes. We test your vehicle battery and alternator for free. <a href="free-battery-test.html">How the free test works</a>.', 'free test alternator check tester', 'Yes. We test your vehicle battery and alternator for free.'),
     ('Sales and billing', 'Do you take my old battery?', 'Yes. Our trade-in offer pays you for your old battery, and it is recycled responsibly. <a href="trade-in-recycling.html">Trade-in and recycling</a>.', 'trade in trade-in recycle recycling old battery dispose', 'Yes. Our trade-in offer pays you for your old battery, and it is recycled responsibly.'),
@@ -172,8 +172,8 @@ FAQ = [
      'start stop start-stop', None),
     ('Product support', 'What is the lifespan of a car battery?', 'A car battery typically lasts 3 to 5 years. AGM batteries may last longer, 5 to 7 years. It depends on factors like climate, driving habits and maintenance.', 'years lifespan life long last', None),
     ('Product support', 'What is CCA?', 'CCA stands for Cold Cranking Amps. It is the battery\'s ability to start the engine in cold temperatures.', 'cca cold cranking cold-cranking amps', None),
-    ('Product support', 'What batteries fit a car with a start-stop system?', 'The recommended battery types for start-stop systems are Absorbent Glass Mat (AGM) or Enhanced Flooded Battery (EFB). Browse them on the <a href="batteries/car-and-truck.html">car and truck page</a>.', 'start-stop start stop fit agm efb', None),
-    ('Product support', 'How do I know I need to replace my battery?', '<ul><li><strong>Slow engine crank:</strong> the engine turns over slowly or hesitates when starting.</li><li><strong>Dimming lights:</strong> headlights and interior lights may be dimmer than usual.</li><li><strong>Electrical issues:</strong> other electrical parts, like the radio, wipers or power locks, may work slowly.</li><li><strong>Warning lights:</strong> the battery warning light may come on in your dashboard.</li><li><strong>Physical signs:</strong> look for corrosion or swelling on the battery terminals.</li></ul><p style="margin-top:12px">Not sure? <a href="free-battery-test.html">Bring it in for a free test</a>.</p>', 'failing signs replace replacing slow crank dim corrosion swelling', None),
+    ('Product support', 'What batteries fit a car with a start-stop system?', 'The recommended battery types for start-stop systems are Absorbent Glass Mat (AGM) or Enhanced Flooded Battery (EFB). Browse them on the <a href="batteries/car-and-truck.html">car and truck page</a>.', 'start-stop start stop fit agm efb', 'The recommended battery types for start-stop systems are Absorbent Glass Mat (AGM) or Enhanced Flooded Battery (EFB).'),
+    ('Product support', 'How do I know I need to replace my battery?', '<ul><li><strong>Slow engine crank:</strong> the engine turns over slowly or hesitates when starting.</li><li><strong>Dimming lights:</strong> headlights and interior lights may be dimmer than usual.</li><li><strong>Electrical issues:</strong> other electrical parts, like the radio, wipers or power locks, may work slowly.</li><li><strong>Warning lights:</strong> the battery warning light may come on in your dashboard.</li><li><strong>Physical signs:</strong> look for corrosion or swelling on the battery terminals.</li></ul><p style="margin-top:12px">Not sure? <a href="free-battery-test.html">Bring it in for a free test</a>.</p>', 'failing signs replace replacing slow crank dim corrosion swelling', 'Signs include a slow engine crank, dimming lights, slow electrical parts like the radio, wipers or power locks, a battery warning light on the dashboard, and corrosion or swelling on the battery terminals.'),
 ]
 for q in FAQ:
     assert '--' not in q[2] and '—' not in q[2]
@@ -200,7 +200,7 @@ import re as _re
 for g, q, a, kw, sch in FAQ:
     txt = sch or _re.sub(r'<[^>]+>', ' ', a)
     txt = _re.sub(r'\s+', ' ', txt).strip()
-    if 'to be confirmed' in txt:
+    if 'to confirm' in txt or 'to be confirmed' in txt:
         continue
     faq_ld['mainEntity'].append({'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': txt}})
 
@@ -256,21 +256,22 @@ ihome = f'''<section class="hero dark halftone"><div class="wrap">
 </div></section>
 
 <section class="section"><div class="wrap">
-<div class="section-head"><h2>Start with what it powers.</h2><p class="lede">Every range lists real models with voltage, capacity and CCA.</p></div>
+<div class="section-head"><h2>Start with what it powers.</h2><p class="lede">Every range lists real models with full specs.</p></div>
 <div class="rows">{cat_rows('')}</div>
 </div></section>
 
 <section class="section dark halftone"><div class="wrap split">
 <div><h2>Not sure it is the battery? We test it free.</h2>
-<p class="lede">Drive in. We test your battery and alternator at no charge. If the battery is done, we help you pick the right one.</p>
+<p class="lede">Battery Solutions Caribbean tests your battery and alternator at no charge. If the battery is done, we help you pick the right one.</p>
 <div class="btn-row"><a class="btn btn-volt" href="free-battery-test.html">Plan a free test</a></div>
-<div class="ph-list" style="margin-top:22px">{addr()}{ph('Bonaire hours to confirm')}</div></div>
+<div class="ph-list" style="margin-top:22px">{ph('Bonaire terms to confirm')}{ph('Bonaire hours to confirm')}</div></div>
 <div><p class="side-title">Signs it is time to test</p><ul class="big-list">{signs}</ul></div>
 </div></section>
 
 <section class="section"><div class="wrap split">
 <div><p class="statement">We pay for your old battery.</p><p class="lede" style="margin-top:18px">Trade it in and we recycle it responsibly. No battery left in the garage.</p><a class="btn btn-ink arrow" href="trade-in-recycling.html">How trade-in works</a></div>
 <div><p class="statement">Fleet and business rates.</p><p class="lede" style="margin-top:18px">Special rates for bulk orders, car-rental fleets and commercial clients.</p><a class="btn btn-ink arrow" href="fleet-commercial.html">Fleet and commercial</a></div>
+<div>{ph('Bonaire terms to confirm')}</div>
 </div></section>
 
 <section class="section tone"><div class="wrap">
@@ -283,8 +284,9 @@ ihome = f'''<section class="hero dark halftone"><div class="wrap">
 <div>{teaser}</div></div></section>
 
 <section class="section dark halftone"><div class="wrap">
-<div class="section-head" style="margin-bottom:28px"><h2>Visit us in Kralendijk.</h2><p class="lede">We accept Visa, Mastercard, PayPal and direct bank transfer.</p></div>
-<div class="ph-list" style="margin-bottom:26px">{addr()}{phone(True)}{ph('Bonaire hours to confirm')}</div>
+<div class="section-head" style="margin-bottom:28px"><h2>Visit us in Kralendijk.</h2></div>
+<p style="margin-bottom:14px">{addr()}</p><p style="margin-bottom:18px">Phone: {phone()}</p>
+<div class="ph-list" style="margin-bottom:26px">{phone(True)}{ph('WhatsApp to confirm')}{ph('Bonaire hours to confirm')}</div>
 <p style="margin-bottom:22px;font-weight:600">{PROOF}</p>
 <div class="btn-row"><a class="btn btn-volt" href="contact.html#form">Send us a message</a><a class="btn btn-line" href="{FB}" rel="noopener">Facebook page</a></div>
 </div></section>'''
@@ -299,7 +301,7 @@ def svc_page(path, title, desc, h1, lede, content, imgs):
     for stem, st in zip(imgs, pos):
         photos += pimg(stem, '', alt='', lazy=False, extra=f' style="{st}"')
     body = f'''<section class="page-head dark halftone"><div class="wrap">
-<div><nav class="crumbs" aria-label="Breadcrumb"><a href="services.html">Services</a></nav><h1>{h1}</h1><p class="lede">{lede}</p>
+<div><nav class="crumbs" aria-label="Breadcrumb"><a href="services.html">Services</a></nav><h1>{h1}</h1><p class="lede">{lede}</p><p>{ph('Bonaire terms to confirm')}</p>
 <div class="btn-row"><a class="btn btn-volt" href="contact.html#form">Contact us</a><a class="btn btn-line" href="battery-finder.html">Battery finder</a></div></div>
 <div class="photos" aria-hidden="true">{photos}</div></div></section>
 {content}
@@ -311,7 +313,7 @@ def svc_page(path, title, desc, h1, lede, content, imgs):
 svc_page('free-battery-test.html', 'Free Battery and Alternator Test Bonaire | Battery Solutions Bonaire',
          'Free vehicle battery and alternator testing on Bonaire. Find out if it is the battery before you buy. Battery Solutions Bonaire.',
          'Find out if it is the battery. Free.',
-         'We test your vehicle battery and alternator at no charge. You know what is wrong before you spend a cent.',
+         'Battery Solutions Caribbean offers free vehicle battery and alternator testing. You know what is wrong before you spend a cent.',
          f'''<section class="section"><div class="wrap split">
 <div><h2>What we test.</h2><ul class="tick"><li>Your vehicle battery.</li><li>Your alternator.</li></ul>
 <p>If the battery is fine, you drive away with an answer. If it is done, we help you choose the right one, including AGM or EFB for start-stop cars.</p>
@@ -325,7 +327,7 @@ svc_page('free-battery-test.html', 'Free Battery and Alternator Test Bonaire | B
 svc_page('trade-in-recycling.html', 'Battery Trade-In and Recycling Bonaire | Battery Solutions Bonaire',
          'Trade in your old battery on Bonaire. We pay for it and recycle it responsibly. Battery Solutions Bonaire.',
          'Get paid for your old battery.',
-         'Our trade-in offer pays you for your old battery. We recycle it responsibly, so it never ends up in the bush.',
+         'Battery Solutions Caribbean pays for your old battery and recycles it responsibly.',
          f'''<section class="section"><div class="wrap split">
 <div><h2>How it works.</h2><ul class="tick"><li>Bring the old battery when you buy a new one.</li><li>We pay you for it.</li><li>We recycle it responsibly.</li></ul>
 <p>Ask us about the trade-in value for your battery type.</p></div>
@@ -335,9 +337,9 @@ svc_page('trade-in-recycling.html', 'Battery Trade-In and Recycling Bonaire | Ba
 svc_page('fleet-commercial.html', 'Fleet and Commercial Battery Rates Bonaire | Battery Solutions Bonaire',
          'Special rates on batteries for bulk orders, car-rental fleets and commercial clients on Bonaire. Truckline heavy duty batteries.',
          'Fleet and bulk rates for Bonaire businesses.',
-         'Car-rental fleets, commercial clients and bulk orders get special rates. Talk to our sales team.',
+         'Battery Solutions Caribbean offers special rates for bulk orders, car-rental fleets and commercial clients. Talk to our sales team.',
          f'''<section class="section"><div class="wrap split">
-<div><h2>Who it is for.</h2><ul class="tick"><li>Car-rental fleets.</li><li>Commercial clients.</li><li>Bulk orders of any size.</li></ul>
+<div><h2>Who it is for.</h2><ul class="tick"><li>Car-rental fleets.</li><li>Commercial clients.</li></ul>
 <p>Contact our sales team for more information and a quote.</p></div>
 <div><h2>Heavy duty on the range.</h2><p>Truckline batteries are made for commercial vehicles with standard energy needs, such as distribution vehicles and agricultural vehicles.</p>
 <p><a class="btn btn-line arrow" href="batteries/car-and-truck.html">See car and truck batteries</a></p></div></div></section>''',
@@ -385,7 +387,7 @@ for slug, name, logo, cls, key in BR:
     brand_sections += f'<div class="split brand-block" id="{slug}"><div class="logo-tile{cls}" style="height:120px">{inner}</div><div>{txt}</div></div>'
 body = f'''<section class="page-head dark halftone"><div class="wrap"><div><h1>VMF, Varta, Duracell, NOCO, Optima and more, under one roof on Bonaire.</h1>
 <p class="lede">Official Caribbean dealer for VMF, Duracell and Procell. The rest of the range comes from the brands below.</p></div></div></section>
-<section class="section"><div class="wrap">{brand_sections}</div></section>'''
+<section class="section"><div class="wrap">{brand_sections}<p style="margin-top:28px">Also in the range: Ecobat, Trojan, Dynac, Odyssey, Cellpower, Q-Batteries.</p></div></section>'''
 page('brands.html', 'Brands | VMF, Varta, Duracell, NOCO, Optima, Rolls, LP | Battery Solutions Bonaire',
      'Battery brands on Bonaire: VMF, Duracell, Procell, Varta, NOCO, Optima, Rolls and LP. Find the range for your car, boat, scooter or solar system.', body)
 
@@ -396,14 +398,14 @@ body = f'''<section class="page-head dark halftone"><div class="wrap"><div><h1>A
 <div><p class="statement">All battery types.<br>All applications.<br>Superior service.</p></div>
 <div class="prose"><p>Battery Solutions Caribbean was formerly known as ZAP Batteries. We provide battery solutions across Curaçao and the Caribbean: automotive, marine, deep cycle and more.</p>
 <p>We are the official Caribbean dealer for VMF, Duracell and Procell, and the range also covers Varta, NOCO, Optima, Rolls and LP.</p>
-<p>The Bonaire branch brings that range closer to home, with free testing, trade-in and fleet rates.</p></div></div></section>
+<p>The Bonaire branch brings that range closer to home.</p></div></div></section>
 <section class="section tone"><div class="wrap"><h2>At a glance.</h2><dl class="facts">
 <div><dt>Company</dt><dd>Battery Solutions Caribbean, formerly ZAP Batteries.</dd></div>
 <div><dt>Headquarters</dt><dd>Curaçao showroom, Orionweg 5, Kaya A, Zeelandia.</dd></div>
 <div><dt>Bonaire branch</dt><dd>{addr()} <a href="{FB}" rel="noopener">Facebook page</a>. {PROOF}.</dd></div>
 <div><dt>Brands</dt><dd>VMF, Duracell, Procell, Varta, NOCO, Optima, Rolls, LP.</dd></div>
-<div><dt>Offers</dt><dd>Free vehicle battery and alternator testing. Trade-in. Fleet and commercial rates.</dd></div>
-<div><dt>Payment</dt><dd>Visa, Mastercard, PayPal and direct bank transfer.</dd></div>
+<div><dt>Offers</dt><dd>Battery Solutions Caribbean offers free vehicle battery and alternator testing, trade-in and fleet rates. {ph('Bonaire terms to confirm')}</dd></div>
+<div><dt>Payment</dt><dd>{ph('Payment methods to confirm')}</dd></div>
 </dl></div></section>
 <section class="section dark halftone"><div class="wrap split wide-left"><div><h2>Come and see us.</h2><p class="lede">Bring the old battery. We test it, free.</p></div>
 <div class="btn-row" style="align-self:center"><a class="btn btn-volt" href="free-battery-test.html">Free battery test</a><a class="btn btn-line" href="contact.html#form">Contact us</a></div></div></section>'''
@@ -420,22 +422,22 @@ body = f'''<section class="page-head dark halftone"><div class="wrap"><div><h1>G
 <div><label for="f-contact">Phone or email</label><input class="field" id="f-contact" name="contact" autocomplete="email" required></div></div>
 <div><label for="f-need">What is it for?</label><select class="field" id="f-need" name="need"><option>Car or truck</option><option>Boat</option><option>Solar or home storage</option><option>Scooter or motorcycle</option><option>Tools, charger or household</option><option>Fleet or business</option><option>Something else</option></select></div>
 <div><label for="f-msg">Details</label><textarea class="field" id="f-msg" name="message" placeholder="Make and year, boat engine, battery code or size. Anything helps."></textarea></div>
-<div class="btn-row"><button class="btn btn-volt" type="submit" data-via="wa">Send by WhatsApp link</button><button class="btn btn-line" type="submit" data-via="mail">Send by email</button></div>
+<div class="btn-row"><button class="btn btn-volt" type="submit">Send by email</button></div>
 </form>
 <div class="form-out" id="form-out" hidden role="status"></div></div>
 <div><h2 style="font-size:clamp(1.7rem,3.4vw,2.4rem)">Find us.</h2>
 <dl class="facts" style="margin-bottom:28px">
 <div><dt>Address</dt><dd>{addr()}</dd></div>
-<div><dt>WhatsApp and phone</dt><dd>{phone(True)}</dd></div>
+<div><dt>Phone</dt><dd>{phone(True)}<p style="margin:10px 0 0">{ph('WhatsApp to confirm')}</p></dd></div>
 <div><dt>Email</dt><dd>{email()}</dd></div>
 <div><dt>Opening hours</dt><dd>{ph('Bonaire hours to confirm')}</dd></div>
 <div><dt>Facebook</dt><dd><a href="{FB}" rel="noopener">Battery Solutions Bonaire</a>, automotive parts store. {PROOF}.</dd></div>
-<div><dt>Payment</dt><dd>Visa, Mastercard, PayPal and direct bank transfer.</dd></div>
+<div><dt>Payment</dt><dd>{ph('Payment methods to confirm')}</dd></div>
 </dl>
 <p class="note-box" style="margin-top:0">Our head office on Curaçao: Orionweg 5, Kaya A, Zeelandia. info@bsc-curacao.com</p></div>
 </div></section>'''
 page('contact.html', 'Contact and Find Us | Battery Solutions Bonaire',
-     'Contact Battery Solutions Bonaire for car, boat, solar and scooter batteries. Send a message by WhatsApp or email, or find us on Bonaire.', body, jsonld=store_ld(), js=('site.js', 'contact.js'))
+     'Contact Battery Solutions Bonaire for car, boat, solar and scooter batteries. Send an email, call us, or find us on Bonaire.', body, jsonld=store_ld(), js=('site.js', 'contact.js'))
 
 # ---------------------------------------------------------------- finder
 def ex(cat, pred, n=4):
@@ -466,7 +468,7 @@ RES = {
     'car.standard': dict(title='A standard car battery.', lead='Without start-stop, a conventional battery does the job.',
         why=['Cars without start-stop run on a conventional battery, like the Varta Silver Dynamic or VMF ranges.', 'A car battery typically lasts 3 to 5 years, depending on climate, driving habits and maintenance.', 'An AGM battery is an upgrade that may last 5 to 7 years.'],
         look=['Match the size and terminal layout of your current battery.', 'Check the CCA, the starting strength.'],
-        cat='car-and-truck', facet='', examples=ex('automotive', lambda r: not r['facets'] or 'Maintenance-free' in r['facets'], 4)),
+        cat='car-and-truck', facet='', examples=ex('automotive', lambda r: r['code'] in ('54464', 'D15', 'E39', '54587'), 4)),
     'car.truck': dict(title='A Truckline heavy duty battery.', lead='Built for vans, distribution vehicles and farm vehicles.',
         why=['Truckline batteries are made for commercial vehicles with standard energy needs, such as distribution vehicles and agricultural vehicles.', 'Fleet and commercial clients get special rates.'],
         look=['Ask about bulk and fleet rates.', 'Bring one for a free test.'],
@@ -487,7 +489,7 @@ RES = {
         why=['Dual purpose and semi traction batteries are made to do both jobs.', 'Optima Blue Top is listed for starting and deep cycle use.'],
         look=['Check both CCA and capacity.', 'Ask us to size it for your boat.'],
         cat='marine', facet='', examples=ex('marine', anyof(nm('Dynac'), nm('Sportline'), nm('Blue Top')), 4)),
-    'solar.small': dict(title='A small sealed deep cycle battery.', lead='6V and 12V sealed units from 1.3Ah to 20Ah.',
+    'solar.small': dict(title='A small sealed deep cycle battery.', lead='6V and 12V units from 0.8Ah to 20Ah.',
         why=['Sealed AGM batteries are maintenance-free.', 'They suit RV, renewable and small power uses.'],
         look=['Match the voltage, 6V or 12V.', 'Check the terminal type and size.'],
         cat='deep-cycle-solar', facet='', examples=ex('deepCycle', lambda r: r['img'] and any(k in r['name'] for k in ('SLA', 'ELC', '12LS')), 4)),
@@ -505,7 +507,7 @@ RES = {
         cat='motorcycle-scooter', facet='', examples=ex('motorcycle', lambda r: True, 4)),
     'scooter.nocode': dict(title='Bring the old battery.', lead='We read the code and match it.',
         why=['Most bike batteries carry a code like YTX7A-BS.', 'We test the old one for free first.'],
-        look=['Bring the old battery or the bike.', 'We recommend AGM for rough roads.'],
+        look=['Bring the old battery or the bike.', 'We read the code and match it.'],
         cat='motorcycle-scooter', facet='', examples=ex('motorcycle', lambda r: True, 4)),
     'scooter.lithium': dict(title='A lithium battery.', lead='NOCO lithium batteries are on the range.',
         why=['Lithium Iron Phosphate is a different chemistry from AGM.', 'Check that the size and terminals fit your bike.'],
@@ -527,19 +529,19 @@ RES = {
 STEPS = {
     'car': dict(q='Does the engine switch off at red lights?', opts=[('startstop', 'Yes, it has start-stop', 'The engine stops and restarts by itself.'), ('standard', 'No, it runs all the time', 'A regular car.'), ('truck', 'It is a truck, van or commercial vehicle', 'Distribution or agricultural vehicles.'), ('unsure', 'I am not sure', 'We will help you find out.')]),
     'boat': dict(q='What should the battery do?', opts=[('start', 'Start the engine', 'Short, strong bursts.'), ('house', 'Run the lights and electronics', 'Fridge, lights, radio.'), ('both', 'Both', 'One battery for everything.')]),
-    'solar': dict(q='How big is the job?', opts=[('small', 'Small system', 'Sealed 6V and 12V, 1.3 to 20Ah.'), ('big', 'Big storage', '12V deep cycle, up to 280Ah.'), ('unsure', 'I am not sure', 'We size it with you.')]),
+    'solar': dict(q='How big is the job?', opts=[('small', 'Small system', '6V and 12V, 0.8 to 20Ah.'), ('big', 'Big storage', '12V deep cycle, up to 280Ah.'), ('unsure', 'I am not sure', 'We size it with you.')]),
     'scooter': dict(q='Do you know the battery code?', opts=[('code', 'Yes, I know the code', 'Like YTX7A-BS.'), ('nocode', 'No, I do not', 'We read it from the old battery.'), ('lithium', 'I want lithium', 'NOCO lithium batteries.')]),
     'tools': dict(q='What do you need?', opts=[('jump', 'A jump starter', 'For a flat battery on the road.'), ('charge', 'A charger or maintainer', 'Keep batteries topped up.'), ('household', 'AA and AAA for the house', 'Rechargeable power.')]),
 }
 FIRST = [('car', 'Car, SUV or truck', 'Daily driver, van or pickup'), ('boat', 'Boat', 'Starting and house batteries'), ('solar', 'Solar or home storage', 'Panels, RV and renewable power'),
          ('scooter', 'Scooter or motorcycle', 'Matched by code'), ('tools', 'Tools, chargers or household', 'Jump starters, chargers, AA and AAA')]
 FD = dict(first=FIRST, steps=STEPS, results=RES)
-body = f'''<section class="page-head dark halftone"><div class="wrap"><div><h1>Find the right battery in three quick questions.</h1>
+body = f'''<section class="page-head dark halftone"><div class="wrap"><div><h1>Find the right battery in two quick questions.</h1>
 <p class="lede">Tell us what it powers. We point you to the battery type that fits, and to real models on our range.</p></div></div></section>
 <section class="section"><div class="wrap"><div class="finder" id="finder" aria-live="polite">
 <noscript><p>The finder needs JavaScript. Browse the <a href="batteries/index.html">batteries</a> instead, or <a href="contact.html#form">ask us</a>.</p></noscript></div></div></section>
 <script type="application/json" id="finder-data">{json.dumps(FD, ensure_ascii=False)}</script>'''
 page('battery-finder.html', 'Battery Finder | Find the Right Car, Boat, Solar or Scooter Battery | Battery Solutions Bonaire',
-     'Answer three quick questions and get the right battery type for your car, boat, solar system, scooter or tools, with real models and a free test.', body, js=('site.js', 'finder.js'))
+     'Answer two quick questions and get the right battery type for your car, boat, solar system, scooter or tools, with real models and a free test.', body, js=('site.js', 'finder.js'))
 
 print('built', len([f for f in os.listdir(ROOT) if f.endswith('.html')]) + len(os.listdir(os.path.join(ROOT, 'batteries'))), 'pages')

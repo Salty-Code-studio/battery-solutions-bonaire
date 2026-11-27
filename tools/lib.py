@@ -10,7 +10,6 @@ ADDRESS = 'Kaya Rotterdam 22, Kralendijk, Bonaire'
 MAPS = 'https://www.google.com/maps/search/?api=1&query=' + 'Kaya+Rotterdam+22+Kralendijk'
 PHONE = '+599 701 5759'
 TEL = 'tel:+5997015759'
-WA = 'https://wa.me/5997015759'
 EMAIL = 'info@bsc-bonaire.com'
 PROOF = '92% recommend on Facebook (10 reviews)'
 
@@ -45,8 +44,8 @@ CATS = [
                 ('Dual purpose does both.', 'Look for Sportline and semi traction models if one battery has to do both jobs.')]),
     dict(key='deepCycle', slug='deep-cycle-solar', name='Deep cycle and solar storage', h1='Deep cycle batteries for solar storage and off-grid power.',
          title='Deep Cycle and Solar Storage Batteries Bonaire | VMF, Ecobat, Optima, Rolls',
-         desc='Sealed deep cycle batteries on Bonaire for solar, RV and renewable storage, from 1.3Ah to 280Ah. VMF, Ecobat, Optima, Rolls, Trojan.',
-         blurb='Sealed deep cycle batteries from 1.3Ah to 280Ah. VMF, Ecobat, Optima, Rolls, Trojan.',
+         desc='Deep cycle batteries on Bonaire for solar, RV and renewable storage, from 0.8Ah to 280Ah. VMF, Ecobat, Optima, Rolls, Trojan.',
+         blurb='Deep cycle batteries from 0.8Ah to 280Ah. VMF, Ecobat, Optima, Rolls, Trojan.',
          lede='Sealed AGM deep cycle batteries for solar, RV and renewable storage, from small 6V units to 280Ah. Pair them with PV cable from the cables page.',
          hero=['dc280-12', 'edc12-110', 'dc104-12'],
          notes=[('Built for deep discharge.', 'VMF deep cycle batteries are made for cyclic deep discharge, with extra robust materials and fleece technology.'),
@@ -165,6 +164,8 @@ def load_catalog():
             if key == 'household':
                 facets.append('Charger' if 'charger' in name.lower() else 'Power bank')
             img = imgs.get(x['image'])
+            if 'B19LS' in name:
+                img = None  # source photo is a truck battery, wrong product
             rows.append(dict(id=f'{key}-{i}', name=name, code=code, brand=brand, text=text, specs=specs, facets=sorted(set(facets)),
                              img=('img/p/' + img['file']) if img else None, w=img['w'] if img else 0, h=img['h'] if img else 0, cat=key))
         out[key] = rows
@@ -229,8 +230,8 @@ def addr(map_link=True):
 
 def phone(btn=False):
     if btn:
-        return f'<a class="btn btn-volt" href="{WA}" rel="noopener">Call or WhatsApp</a>'
-    return f'<a href="{TEL}">{PHONE}</a> (<a href="{WA}" rel="noopener">call or WhatsApp</a>)'
+        return f'<a class="btn btn-volt" href="{TEL}">Call {PHONE}</a>'
+    return f'<a href="{TEL}">{PHONE}</a>'
 
 
 def email():
@@ -250,7 +251,6 @@ def footer(depth):
 <div class="about">
 <a class="brand" href="{p}index.html"><img src="{p}img/bsc-mark.webp" width="26" height="40" alt=""><span>Battery Solutions<small>Bonaire</small></span></a>
 <p>The Bonaire branch of Battery Solutions Caribbean, formerly ZAP Batteries.</p>
-<p>We accept Visa, Mastercard, PayPal and direct bank transfer.</p>
 </div>
 <div><h2>Batteries</h2><ul>
 <li><a href="{p}batteries/car-and-truck.html">Car and truck</a></li>
@@ -304,11 +304,10 @@ def store_ld():
     return {
         '@context': 'https://schema.org', '@type': 'Store',
         'name': 'Battery Solutions Bonaire',
-        'description': 'Car, boat, motorcycle, solar and household batteries, chargers and cables on Bonaire. Free battery and alternator testing, trade-in and recycling, fleet rates.',
+        'description': 'Car, boat, motorcycle, solar and household batteries, chargers and cables on Bonaire.',
         'parentOrganization': {'@type': 'Organization', 'name': 'Battery Solutions Caribbean', 'alternateName': 'ZAP Batteries'},
         'areaServed': {'@type': 'AdministrativeArea', 'name': 'Bonaire'},
         'address': {'@type': 'PostalAddress', 'streetAddress': 'Kaya Rotterdam 22', 'addressLocality': 'Kralendijk', 'addressRegion': 'Bonaire', 'addressCountry': 'BQ'},
         'telephone': PHONE, 'email': EMAIL, 'hasMap': MAPS, 'priceRange': '$',
-        'paymentAccepted': 'Visa, Mastercard, PayPal, Bank transfer',
         'sameAs': [FB],
     }
