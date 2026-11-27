@@ -1,0 +1,10132 @@
+{
+ "household": [
+  {
+   "id": "ho1",
+   "name": "Duracell CEF14",
+   "brand": "Duracell",
+   "keywords": [
+    "charger",
+    "aa",
+    "aaa",
+    "CEF14",
+    "alkaline"
+   ],
+   "image": "CEF14-Dh7NWYdr.webp",
+   "text": "AA/AAA Hi Speed charger incl 4 batteries",
+   "specs": [
+    {
+     "label": "Battery Included",
+     "value": "2x AA & 2x AAA"
+    },
+    {
+     "label": "Battery Type",
+     "value": "AA & AAA"
+    },
+    {
+     "label": "Charge Time",
+     "value": "4 Hours"
+    }
+   ]
+  },
+  {
+   "id": "ho2",
+   "name": "Duracell CEF22",
+   "brand": "Duracell",
+   "keywords": [
+    "charger",
+    "aa",
+    "aaa",
+    "CEF22",
+    "alkaline"
+   ],
+   "image": "cef22-CX28zem8.webp",
+   "text": "Duracell CEF22 High speed multicharger",
+   "specs": [
+    {
+     "label": "Type",
+     "value": "Alkaline"
+    },
+    {
+     "label": "Size",
+     "value": "AA"
+    },
+    {
+     "label": "Shelf Life",
+     "value": "10 Years"
+    }
+   ]
+  },
+  {
+   "id": "ho3",
+   "name": "Duracell CEF27",
+   "brand": "Duracell",
+   "keywords": [
+    "rechargeable",
+    "charger",
+    "aa",
+    "aaa",
+    "eco"
+   ],
+   "image": "CEF27-B2GNjxx1.webp",
+   "text": "Duracell Rechargeable Charger Kit - Eco-friendly solution with AA/AAA batteries. Save money and reduce waste.",
+   "specs": [
+    {
+     "label": "Battery Included",
+     "value": "2x AA & 2x AAA"
+    },
+    {
+     "label": "Battery Type",
+     "value": "AA & AAA"
+    },
+    {
+     "label": "Charge Time",
+     "value": "45 min"
+    }
+   ]
+  },
+  {
+   "id": "ho4",
+   "name": "Duracell PowerBoost Pack",
+   "brand": "Duracell",
+   "keywords": [
+    "powerbank",
+    "portable",
+    "usb"
+   ],
+   "image": "StudioShots_12_G350_HO-CN_2kstk.webp",
+   "text": "Duracell PowerBoost Battery Pack - High-capacity portable power for smartphones, tablets, and USB devices.",
+   "specs": [
+    {
+     "label": "Capacity",
+     "value": "10,000 mAh"
+    },
+    {
+     "label": "Output",
+     "value": "USB-A & USB-C"
+    }
+   ]
+  },
+  {
+   "id": "ho5",
+   "name": "Varta AA/AAA LCD multi charger+",
+   "brand": "Varta",
+   "keywords": [
+    "charger",
+    "aa",
+    "aaa",
+    "Varta",
+    "lcd",
+    "multi"
+   ],
+   "image": "1559-CwBJD_nn.webp",
+   "text": "AA/AAA Hi Speed charger",
+   "specs": [
+    {
+     "label": "Battery Type",
+     "value": "AA & AAA"
+    },
+    {
+     "label": "Weight",
+     "value": "550 grams"
+    }
+   ]
+  },
+  {
+   "id": "ho6",
+   "name": "Varta AA/AAA mini charger",
+   "brand": "Varta",
+   "keywords": [
+    "charger",
+    "aa",
+    "aaa",
+    "Varta",
+    "mini"
+   ],
+   "image": "vMini-B6kW0UyG.webp",
+   "text": "AA/AAA Hi Speed charger",
+   "specs": [
+    {
+     "label": "Battery Type",
+     "value": "AA & AAA"
+    }
+   ]
+  },
+  {
+   "id": "ho7",
+   "name": "Varta AA/AAA plug charger",
+   "brand": "Varta",
+   "keywords": [
+    "charger",
+    "aa",
+    "aaa",
+    "Varta",
+    "mini"
+   ],
+   "image": "vPlug-D_10s0My.webp",
+   "text": "AA/AAA Hi Speed charger",
+   "specs": [
+    {
+     "label": "Battery Type",
+     "value": "AA & AAA"
+    }
+   ]
+  }
+ ],
+ "cables": [
+  {
+   "id": "ca1",
+   "name": "Battery Cable (Tin) 16mm Red",
+   "keywords": [
+    "16mm"
+   ],
+   "image": "16mmRed-Dwe2f2v9.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": ""
+    },
+    {
+     "label": "Color",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "ca2",
+   "name": "Battery Cable (Tin) 16mm Black",
+   "keywords": [
+    "16mm"
+   ],
+   "image": "16mmBlack-BIPp1rVl.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": ""
+    },
+    {
+     "label": "Color",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "ca3",
+   "name": "Battery Cable (Tin) 25mm Red",
+   "keywords": [
+    "25mm"
+   ],
+   "image": "25mmR-Z2lSw25d.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": ""
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    }
+   ]
+  },
+  {
+   "id": "ca4",
+   "name": "Battery Cable (Tin) 25mm Black",
+   "keywords": [
+    "25mm"
+   ],
+   "image": "25mmB-CfLwXbNL.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": ""
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    }
+   ]
+  },
+  {
+   "id": "ca5",
+   "name": "Battery Cable (Tin) 35mm Red",
+   "keywords": [
+    "35mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "35mm"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    }
+   ]
+  },
+  {
+   "id": "ca6",
+   "name": "Battery Cable (Tin) 35mm Black",
+   "keywords": [
+    "35mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "35mm"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    }
+   ]
+  },
+  {
+   "id": "ca7",
+   "name": "Battery Cable (Tin) 50mm Red",
+   "keywords": [
+    "50mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "50mm"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    }
+   ]
+  },
+  {
+   "id": "ca8",
+   "name": "Battery Cable (Tin) 50mm Black",
+   "keywords": [
+    "50mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "50mm"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    }
+   ]
+  },
+  {
+   "id": "ca9",
+   "name": "Battery Cable (Tin) 70mm Red",
+   "keywords": [
+    "70mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "70mm"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    }
+   ]
+  },
+  {
+   "id": "ca10",
+   "name": "Battery Cable (Tin) 70mm Black",
+   "keywords": [
+    "70mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "AWG",
+     "value": "70mm"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    }
+   ]
+  },
+  {
+   "id": "ca11",
+   "name": "Battery Cable 120mm Red - Roll 50 Metres",
+   "keywords": [
+    "120mm"
+   ],
+   "image": "DG-3399120-BG27tY5F.png",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "120mm"
+    }
+   ]
+  },
+  {
+   "id": "ca12",
+   "name": "Battery Cable 120mm Black - Roll 50 Metres",
+   "keywords": [
+    "120mm"
+   ],
+   "image": "DG-3399120B-BDZP95UC.png",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "120mm"
+    }
+   ]
+  },
+  {
+   "id": "ca13",
+   "name": "Battery Cable 25mm Red - Roll 50 Metres",
+   "keywords": [
+    "25mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "25mm"
+    }
+   ]
+  },
+  {
+   "id": "ca14",
+   "name": "Battery Cable 25mm Black - Roll 50 Metres",
+   "keywords": [
+    "25mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "25mm"
+    }
+   ]
+  },
+  {
+   "id": "ca15",
+   "name": "Battery Cable 35mm Red - Roll 50 Metres",
+   "keywords": [
+    "35mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "35mm"
+    }
+   ]
+  },
+  {
+   "id": "ca16",
+   "name": "Battery Cable 35mm Black - Roll 50 Metres",
+   "keywords": [
+    "35mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "35mm"
+    }
+   ]
+  },
+  {
+   "id": "ca17",
+   "name": "Battery Cable 50mm Red - Roll 50 Metres",
+   "keywords": [
+    "50mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "50mm"
+    }
+   ]
+  },
+  {
+   "id": "ca18",
+   "name": "Battery Cable 50mm Black - Roll 50 Metres",
+   "keywords": [
+    "50mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "50mm"
+    }
+   ]
+  },
+  {
+   "id": "ca19",
+   "name": "Battery Cable 70mm Red - Roll 50 Metres",
+   "keywords": [
+    "70mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "70mm"
+    }
+   ]
+  },
+  {
+   "id": "ca20",
+   "name": "Battery Cable 70mm Black - Roll 50 Metres",
+   "keywords": [
+    "70mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "70mm"
+    }
+   ]
+  },
+  {
+   "id": "ca21",
+   "name": "Battery Cable 95mm Red - Roll 50 Metres",
+   "keywords": [
+    "95mm",
+    "50m"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "95mm"
+    }
+   ]
+  },
+  {
+   "id": "ca22",
+   "name": "Battery Cable 95mm Black - Roll 50 Metres",
+   "keywords": [
+    "95mm",
+    "50 meters"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "50m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "95mm"
+    }
+   ]
+  },
+  {
+   "id": "ca23",
+   "name": "Solar Cable (PV) 4mm Red - Roll 100 Metres",
+   "keywords": [
+    "100m",
+    "solar",
+    "solar cable",
+    "4mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "100m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "4mm"
+    }
+   ]
+  },
+  {
+   "id": "ca24",
+   "name": "Solar Cable (PV) 4mm Black - Roll 100 Metres",
+   "keywords": [
+    "100m",
+    "solar",
+    "solar cable",
+    "4mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "100m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "4mm"
+    }
+   ]
+  },
+  {
+   "id": "ca25",
+   "name": "Solar Cable (PV) 6mm Red - Roll 100 Metres",
+   "keywords": [
+    "100m",
+    "solar",
+    "solar cable",
+    "6mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "100m"
+    },
+    {
+     "label": "Color",
+     "value": "Red"
+    },
+    {
+     "label": "AWG",
+     "value": "6mm"
+    }
+   ]
+  },
+  {
+   "id": "ca26",
+   "name": "Solar Cable (PV) 6mm Black - Roll 100 Metres",
+   "keywords": [
+    "100m",
+    "solar",
+    "solar cable",
+    "6mm"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Length",
+     "value": "100m"
+    },
+    {
+     "label": "Color",
+     "value": "Black"
+    },
+    {
+     "label": "AWG",
+     "value": "6mm"
+    }
+   ]
+  }
+ ],
+ "chargers": [
+  {
+   "id": "ch1",
+   "name": "GENPRO10X1",
+   "brand": "NOCO",
+   "keywords": [
+    "charger",
+    "onboard",
+    "GENPRO10X1",
+    "10a"
+   ],
+   "image": "GENPRO10X1-B5SuYNTv.webp",
+   "text": "NOCO 1-Bank 10A Onboard Battery Charger. Similar to our GEN1, only better. It's 41% smaller and delivers 33% more power.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 1 Bank Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 1 Bank (150 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch2",
+   "name": "GENPRO10X2",
+   "brand": "NOCO",
+   "keywords": [
+    "charger",
+    "20a",
+    "GENPRO10X2",
+    "onboard"
+   ],
+   "image": "GENPRO10X2-BbB36jen.webp",
+   "text": "NOCO 2-Bank 20A Pro Onboard Battery Charger. Similar to our GEN2, only better. It's 19% smaller and delivers 33% more power.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 2 Bank Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 2 Banks (300 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch3",
+   "name": "GENPRO10X3",
+   "brand": "NOCO",
+   "keywords": [
+    "charger",
+    "30a",
+    "onboard"
+   ],
+   "image": "GENPRO10X3-DOUKY6Q9.webp",
+   "text": "NOCO 3-Bank 30A Pro Onboard Battery Charger. Similar to our GEN3, only better. It's 19% smaller and delivers 33% more power.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 3 Banks Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 3 Banks (450 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch4",
+   "name": "GENPRO10X4",
+   "brand": "NOCO",
+   "keywords": [
+    "charger",
+    "onboard",
+    "40a"
+   ],
+   "image": "GENPRO10X4-Dq-2-BDE.webp",
+   "text": "NOCO 4-Bank 40A Pro Onboard Battery Charger. Similar to our GEN4, only better. It's 10% smaller and delivers 33% more power.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 4 Banks Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 4 Banks (600 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch5",
+   "name": "U65 65W USB-C CHARGER",
+   "brand": "NOCO",
+   "keywords": [
+    "charger",
+    "USB-C",
+    "U65",
+    "Boost x Lithium",
+    "jump starter"
+   ],
+   "image": "u65-BrPZUx2f.webp",
+   "text": "Designed for recharging NOCO Boost X Lithium Jump Starters. Engineered to safely and efficiently recharge GBX45, GBX55, GBX75 and GBX155 up to five times faster than traditional USB wall or car chargers.",
+   "specs": [
+    {
+     "label": "Input",
+     "value": "100-240VAC 50-60Hz"
+    },
+    {
+     "label": "Output",
+     "value": "USB-C: 3 Amps / 5 Volts 3 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3.25 Amps / 20 Volts 65 Watts Max"
+    },
+    {
+     "label": "Compatible with",
+     "value": "GBX155 GBX45 GBX55 GBX75"
+    }
+   ]
+  },
+  {
+   "id": "ch6",
+   "name": "GBC015 NOCO EVA Protection Case GB150",
+   "brand": "NOCO",
+   "keywords": [
+    "GBC015",
+    "EVA",
+    "protection case"
+   ],
+   "image": "gbc015-sk4ai4jO.webp",
+   "text": "The lightweight, durable, and rugged GBC015 EVA Protective Case has a semi-rigid custom exterior with zipper closures and a reinforced handle. The rubberized EVA exterior offers protection from moisture, impact, dust, and other environmental factors, while the molded interior perfectly fits, stores, and protects its corresponding NOCO Boost UltraSafe jump starter.",
+   "specs": [
+    {
+     "label": "Weight",
+     "value": "0.82 kg"
+    },
+    {
+     "label": "Compatible  Models",
+     "value": "GB150"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x372x136 mm"
+    }
+   ]
+  },
+  {
+   "id": "ch7",
+   "name": "GBC013 NOCO EVA Protection Case",
+   "brand": "NOCO",
+   "keywords": [
+    "GBC013",
+    "EVA",
+    "protection case"
+   ],
+   "image": "gbc013-DSTqH2IP.webp",
+   "text": "The lightweight, durable, and rugged GBC013 EVA Protective Case has a semi-rigid custom exterior with zipper closures and a reinforced handle. The rubberized EVA exterior offers protection from moisture, impact, dust, and other environmental factors, while the molded interior perfectly fits, stores, and protects its corresponding NOCO Boost UltraSafe jump starters— the GB20, GB30, and GB40 (sold separately)",
+   "specs": [
+    {
+     "label": "Weight",
+     "value": "0.36 kg"
+    },
+    {
+     "label": "Compatible  Models",
+     "value": "gb20, gb40"
+    },
+    {
+     "label": "Dimensions",
+     "value": "146x258x97 mm"
+    }
+   ]
+  },
+  {
+   "id": "ch8",
+   "name": "GBC014 NOCO EVA Protection Case",
+   "brand": "NOCO",
+   "keywords": [
+    "GBC014",
+    "EVA",
+    "protection case"
+   ],
+   "image": "gbc014-CZJmf6It.webp",
+   "text": "The lightweight, durable, and rugged GBC014 EVA Protective Case has a semi-rigid custom exterior with zipper closures and a reinforced handle. The rubberized EVA exterior offers protection from moisture, impact, dust, and other environmental factors, while the molded interior perfectly fits, stores, and protects its corresponding NOCO Boost UltraSafe jump starter— the GB70 Boost HD (sold separately).",
+   "specs": [
+    {
+     "label": "Weight",
+     "value": "0.64 kg"
+    },
+    {
+     "label": "Compatible  Models",
+     "value": "gb70"
+    },
+    {
+     "label": "Dimensions",
+     "value": "206x314x138 mm"
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "name": "GBC104 NOCO EVA Protection Case",
+   "brand": "NOCO",
+   "keywords": [
+    "GBC104",
+    "EVA",
+    "protection case"
+   ],
+   "image": "gbc104-DjXJaTvq.webp",
+   "text": "The lightweight, durable, and rugged GBC104 EVA Protective Case has a semi-rigid custom exterior with zipper closures and a reinforced handle. The rubberized EVA exterior offers protection from moisture, impact, dust, and other environmental factors, while the molded interior perfectly fits, stores, and protects its corresponding NOCO Boost X UltraSafe lithium jump starters— the GBX155 (sold separately).",
+   "specs": [
+    {
+     "label": "Weight",
+     "value": "1.09 kg"
+    },
+    {
+     "label": "Compatible  Models",
+     "value": "gbx155"
+    },
+    {
+     "label": "Dimensions",
+     "value": "241x368x127 mm"
+    }
+   ]
+  },
+  {
+   "id": "ch9",
+   "name": "GENIUS10",
+   "brand": "NOCO",
+   "keywords": [
+    "genius10",
+    "6 volt",
+    "12 volt",
+    "maintainer",
+    "desulfator",
+    "charger"
+   ],
+   "image": "genius10-C-DF0xW-.webp",
+   "text": "The GENIUS10 is a 6-volt and 12-volt battery charger, battery maintainer, and battery desulfator rated at 10-amp for lead-acid automotive, marine, and deep-cycle batteries, including flooded, gel, AGM, and maintenance-free, plus lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC, Voltages: 6 & 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts (Max). Efficiency: 87% (120VAC / 230VAC)"
+    }
+   ]
+  },
+  {
+   "id": "ch10",
+   "name": "GENIUS1",
+   "brand": "NOCO",
+   "keywords": [
+    "genius1",
+    "battery maintainer",
+    "charger",
+    "6 volt",
+    "12 volt",
+    "6-volt",
+    "12-volt",
+    "desulfator"
+   ],
+   "image": "genius1-DNGFvP-V.webp",
+   "text": "The GENIUS1 is a 6-volt and 12-volt battery charger, battery maintainer, and battery desulfator rated at 1-amp for lead-acid automotive, marine, and deep-cycle batteries, including flooded, gel, AGM, and maintenance-free, plus lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 1 Amps DC, Voltages: 6 & 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 15 Watts (Max). Efficiency: 87% (120VAC / 230VAC)"
+    }
+   ]
+  },
+  {
+   "id": "ch11",
+   "name": "GENIUS2",
+   "brand": "NOCO",
+   "keywords": [
+    "genius2",
+    "battery maintainer",
+    "charger",
+    "6 volt",
+    "12 volt",
+    "6-volt",
+    "12-volt",
+    "desulfator"
+   ],
+   "image": "genius2-C4Q8fPB4.webp",
+   "text": "The GENIUS2 is a 6-volt and 12-volt battery charger, battery maintainer, and battery desulfator rated at 2-amps for lead-acid automotive, marine, and deep-cycle batteries, including flooded, gel, AGM, and maintenance-free, plus lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 2 Amps DC, Voltages: 6 & 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 30 Watts (Max). Efficiency: 87% (120VAC / 230VAC)"
+    }
+   ]
+  },
+  {
+   "id": "ch12",
+   "name": "GENIUS2D",
+   "brand": "NOCO",
+   "keywords": [
+    "genius2d",
+    "battery maintainer",
+    "charger",
+    "12-volt",
+    "12 volt",
+    "desulfator"
+   ],
+   "image": "genius2d-BURBATCZ.webp",
+   "text": "The GENIUS2D is a 2-amp direct-mount battery charger and battery maintainer engineered to be securely mounted nearby the battery. Its designed for all types of 12-volt lead-acid batteries, including flooded, gel, AGM and other maintenance-free batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "100V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 2 Amps DC, Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 28 Watts (Max). Efficiency: 87%"
+    }
+   ]
+  },
+  {
+   "id": "ch13",
+   "name": "GENIUS5",
+   "brand": "NOCO",
+   "keywords": [
+    "genius5",
+    "battery maintainer",
+    "charger",
+    "5 amp",
+    "12 volt",
+    "desulfator"
+   ],
+   "image": "genius5-EOgrdmJI.webp",
+   "text": "The GENIUS5 is a 6-volt and 12-volt battery charger, battery maintainer, and battery desulfator rated at 5-amps for lead-acid automotive, marine, and deep-cycle batteries, including flooded, gel, AGM, and maintenance-free, plus lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 5 Amps DC, Voltages: 6 & 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 75 Watts (Max). Efficiency: 86% (120VAC / 230VAC)"
+    }
+   ]
+  },
+  {
+   "id": "ch14",
+   "name": "GB20 - 500A 12V BOOST SPORT",
+   "brand": "NOCO",
+   "keywords": [
+    "gb20",
+    "jump starter",
+    "charger",
+    "500 amp",
+    "12 volt"
+   ],
+   "image": "gb20-BjTH53Ax.webp",
+   "text": "The GB20 is a portable lithium-ion battery jump starter pack that delivers 500-amps for jump starting a dead battery in seconds. Designed for a car, boat, motorcycle, RV and more with gas engines up to 4 liters.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "500 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "24 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input/Output",
+     "value": "5 Volts 2.1 Amps Max"
+    }
+   ]
+  },
+  {
+   "id": "ch15",
+   "name": "GB40 - 1000A 12V BOOST PLUS",
+   "brand": "NOCO",
+   "keywords": [
+    "gb40",
+    "jump starter",
+    "charger",
+    "1000 amp",
+    "12 volt"
+   ],
+   "image": "gb40-C5c7E_-6.webp",
+   "text": "The GB40 is a portable lithium-ion battery jump starter pack that delivers 1,000-amps for jump starting a dead battery in seconds. Designed for a car, boat, RV, truck and more with gas engines up to 6 liters, and diesel engines up to 3 liters.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "1000 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "24 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input/Output",
+     "value": "5 Volts 2.1 Amps Max"
+    }
+   ]
+  },
+  {
+   "id": "ch16",
+   "name": "GBX45 - 1250A 12V BOOST X",
+   "brand": "NOCO",
+   "keywords": [
+    "gb4x5",
+    "jump starter",
+    "charger",
+    "1250 amp",
+    "12 volt"
+   ],
+   "image": "gbx45-C-To6iNA.webp",
+   "text": "Introducing a new kind of jump starting experience featuring our latest PX Lithium Technology that delivers incredible power, ultra-fast charging, and unmatched versatility. This isn't an upgrade— it's a whole new series. The new Boost X offers more starting power and unleashes maximum power delivery for the most demanding starts. Paired with USB-C Power Delivery technology to recharge insanely fast.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "1250 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "31 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input",
+     "value": "USB-C: 5 Volts 1.5 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    },
+    {
+     "label": "USB Output",
+     "value": "USB-A: 5 Volts 2.1 Amps Max / 10 Watts Max. USB-C: 5 Volts 3 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    }
+   ]
+  },
+  {
+   "id": "ch17",
+   "name": "GB70 - 2000A 12V BOOST HD",
+   "brand": "NOCO",
+   "keywords": [
+    "gb70",
+    "jump starter",
+    "charger",
+    "2000 amp",
+    "12 volt",
+    "12v"
+   ],
+   "image": "gb70-B4Np0HJL.webp",
+   "text": "The GB70 is a portable lithium-ion battery jump starter pack that delivers 2,000-amps for jump starting a dead battery in seconds. Designed for gas engines up to 8 liters and diesel engines up to 6 liters for cars, SUVs, trucks, boats, RVs, and more.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "2000 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "56 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input/Ouput",
+     "value": "USB-C: 5 Volts 2.1 Amps Max"
+    },
+    {
+     "label": "12V XGC Input",
+     "value": "12 Volts, 3 Amp Fast Charge (3 Hour Recharge)"
+    }
+   ]
+  },
+  {
+   "id": "ch18",
+   "name": "GBX75 - 2500A 12V BOOST X",
+   "brand": "NOCO",
+   "keywords": [
+    "GBX75",
+    "jump starter",
+    "charger",
+    "2500 amp",
+    "12 volt",
+    "12v"
+   ],
+   "image": "gbx75-BLpmWyUf.webp",
+   "text": "Featuring our latest PX Lithium Technology that delivers incredible power, ultra-fast charging, and unmatched versatility. This isn't an upgrade— it's a whole new series. The new Boost X offers more starting power and unleashes maximum power delivery for the most demanding starts. Paired with USB-C Power Delivery technology to recharge insanely fast.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "2500 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "74 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input",
+     "value": "USB-C: 5 Volts 1.5 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    },
+    {
+     "label": "USB output",
+     "value": "USB-A: 5 Volts 2.1 Amps Max / 10 Watts Max. USB-C: 5 Volts 3 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps12 Volts, 3 Amp Fast Charge (3 Hour Recharge)"
+    }
+   ]
+  },
+  {
+   "id": "ch19",
+   "name": "GB150 - 3000A 12V BOOST PRO",
+   "brand": "NOCO",
+   "keywords": [
+    "GB150",
+    "jump starter",
+    "charger",
+    "3000 amp",
+    "12 volt",
+    "12v",
+    "3000a"
+   ],
+   "image": "gb150-DoPUcvAy.webp",
+   "text": "Featuring our latest PX Lithium Technology that delivers incredible power, ultra-fast charging, and unmatched versatility. This isn't an upgrade— it's a whole new series. The new Boost X offers more starting power and unleashes maximum power delivery for the most demanding starts. Paired with USB-C Power Delivery technology to recharge insanely fast.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "3000 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "88 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input/Output",
+     "value": "USB-C: 5 Volts 2.1 Amps Max"
+    },
+    {
+     "label": "XGC Input",
+     "value": "12 Volts, 5 Amp Fast Charge (3 Hour Recharge)"
+    },
+    {
+     "label": "XGC Output",
+     "value": "12 Volts, 15 Amp"
+    }
+   ]
+  },
+  {
+   "id": "ch20",
+   "name": "GBX155 - 4250A 12V BOOST X",
+   "brand": "NOCO",
+   "keywords": [
+    "GBX155",
+    "jump starter",
+    "charger",
+    "4250 amp",
+    "12 volt",
+    "12v",
+    "4250a"
+   ],
+   "image": "gbx155-BosThNpk.webp",
+   "text": "Featuring our latest PX Lithium Technology that delivers incredible power, ultra-fast charging, and unmatched versatility. This isn't an upgrade— it's a whole new series. The new Boost X offers more starting power and unleashes maximum power delivery for the most demanding starts. Paired with USB-C Power Delivery technology to recharge insanely fast.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "4250 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "99 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input",
+     "value": "USB-C: 5 Volts 1.5 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    },
+    {
+     "label": "USB Output",
+     "value": "USB-A: 5 Volts 2.1 Amps Max / 10 Watts Max. USB-C: 5 Volts 3 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    }
+   ]
+  },
+  {
+   "id": "ch21",
+   "name": "AX65 - 2000A JUMP STARTER + 67 LPM 100 PSI AIR COMPRESSOR",
+   "brand": "NOCO",
+   "keywords": [
+    "AX65",
+    "jump starter",
+    "charger",
+    "2000 amp",
+    "12 volt",
+    "12v",
+    "2000a"
+   ],
+   "image": "ax65-B16df6eR.webp",
+   "text": "Introducing the AX65, the ultimate all-in-one portable jump starter, tire inflator, and flashlight engineered to be your essential car accessory and emergency roadside companion. With 2000 amps of power, the AX65 effortlessly jump starts everything from cars and motorcycles to SUVs and tractors, handling engines up to 8.0-liter gasoline and 6.0-liter diesel with ease.",
+   "specs": [
+    {
+     "label": "Starting Current",
+     "value": "2000 Amps (Peak)"
+    },
+    {
+     "label": "Battery Types",
+     "value": "12 Volt Lead-Acid Batteries"
+    },
+    {
+     "label": "Internal Battery",
+     "value": "31.8 Watt-Hour Lithium-Ion"
+    },
+    {
+     "label": "USB Input",
+     "value": "USB-C: 5 Volts 1.5 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    },
+    {
+     "label": "USB Output",
+     "value": "USB-C: 5 Volts 3 Amps / 9 Volts 3 Amps / 12 Volts 3 Amps / 15 Volts 3 Amps / 20 Volts 3 Amps"
+    }
+   ]
+  },
+  {
+   "id": "ch22",
+   "name": "GEN5X2 - 2-BANK, 10-AMP ON-BOARD BATTERY CHARGER",
+   "brand": "NOCO",
+   "keywords": [
+    "GEN5X2",
+    "on-board",
+    "charger",
+    "battery maintainer",
+    "maintainer",
+    "desulfator",
+    "10a",
+    "10 amps",
+    "rapair mode"
+   ],
+   "image": "gen5x2-DHp08qB7.webp",
+   "text": "Meet the all-new GEN5X2. Similar to our GENM2, only better. It's 27% smaller and delivers 43% more power. It's one of the best performing onboard marine battery chargers we have ever made. A two-bank onboard battery charger rated at 10-amps (5-amps per bank) for 12-volt batteries, including marine, boat, starter, and deep-cycle batteries. Independently charge and contRoll each battery bank with selectable charging modes - including 12V, 12V AGM, 12V Lithium, and 12V Repair Mode - for all types of lead-acid and lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 5 Amps DC x 2 Banks. Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 72 Watts x 2 Banks (140 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch23",
+   "name": "GEN5X3 NOCO 3-Bank 15A Onboard Battery Charger",
+   "brand": "NOCO",
+   "keywords": [
+    "GEN5X3",
+    "on-board",
+    "charger",
+    "battery maintainer",
+    "maintainer",
+    "desulfator",
+    "15a",
+    "15 amps",
+    "rapair mode"
+   ],
+   "image": "gen5x3_3-Ccx2M2a3.webp",
+   "text": "Meet the all-new GEN5X3. Similar to our GENM3, only better. It's 37% smaller and delivers 43% more power. It's one of the best performing onboard marine battery chargers we have ever made. A three-bank onboard battery charger rated at 15-amps (5-amps per bank) for 12-volt batteries, including marine, boat, starter, and deep-cycle batteries. Independently charge and control each battery bank with selectable charging modes - including 12V, 12V AGM, 12V Lithium, and 12V Repair Mode - for all types of lead-acid and lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 5 Amps DC x 3 Banks. Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 72 Watts x 3 Banks (220 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch24",
+   "name": "GENPRO10X2 NOCO 2-Bank 20A Pro Onboard Battery Charger",
+   "brand": "NOCO",
+   "keywords": [
+    "GENPRO10X2",
+    "on-board",
+    "charger",
+    "battery maintainer",
+    "maintainer",
+    "desulfator",
+    "10a",
+    "10 amps",
+    "rapair mode"
+   ],
+   "image": "GENPRO10X2-BbB36jen.webp",
+   "text": "Meet the all-new GENPRO10X2. Similar to our GEN2, only better. It's 19% smaller and delivers 33% more power. It's one of the best performing onboard marine battery chargers we have ever made. A two-bank onboard battery charger rated at 20-amps (10-amps per bank) for 12-volt batteries, including marine, boat, starter, and deep-cycle batteries. Independently charge and control each battery bank with selectable charging modes - including 12V, 12V AGM, 12V Lithium, and 12V Repair Mode - for all types of lead-acid and lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 2 Banks. Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 2 Banks (300 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch25",
+   "name": "GENPRO10X4 NOCO 2-Bank 20A Pro Onboard Battery Charger",
+   "brand": "NOCO",
+   "keywords": [
+    "GENPRO10X4",
+    "on-board",
+    "charger",
+    "battery maintainer",
+    "maintainer",
+    "desulfator",
+    "10a",
+    "10 amps",
+    "waterproof"
+   ],
+   "image": "GENPRO10X4-Dq-2-BDE.webp",
+   "text": "Meet the all-new GENPRO10X4. Similar to our GEN4, only better. It's 10% smaller and delivers 33% more power. It's one of the best performing onboard marine battery chargers we have ever made. A four-bank onboard battery charger rated at 40-amps (10-amps per bank) for 12-volt batteries, including marine, boat, starter, and deep-cycle batteries. Independently charge and control each battery bank with selectable charging modes - including 12V, 12V AGM, 12V Lithium, and 12V Repair Mode - for all types of lead-acid and lithium-ion batteries.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "120V to 240V AC"
+    },
+    {
+     "label": "Frequency",
+     "value": "50Hz to 60Hz"
+    },
+    {
+     "label": "Charging",
+     "value": "Current: 10 Amps DC x 4 Banks. Voltages: 12 Volts"
+    },
+    {
+     "label": "Power",
+     "value": "Consumption: 150 Watts x 4 Banks (600 Watts Max)"
+    }
+   ]
+  },
+  {
+   "id": "ch26",
+   "name": "NOCO 6-Foot AC Port Plug (extension cord) - on board chargers",
+   "brand": "NOCO",
+   "keywords": [
+    "GCP1E",
+    "battery maintainer",
+    "waterproof",
+    "AC PORT PLUG",
+    "extension cable",
+    "extension",
+    "integrated"
+   ],
+   "image": "gcp1e-6Yy8fmpJ.webp",
+   "text": "The GCP1E is an AC Port Plug with an integrated extension cable (6-feet) that offers optimal flexibility and ease of installation. It can mount to the exterior of any vehicle to make the charging port more accessible. Equipped with heavy duty 14 AWG wire to supply power to your device, GCP1E is rated at 15 amperes and 125 volts for peak performance.",
+   "specs": [
+    {
+     "label": "Cable Length",
+     "value": "1.83m"
+    },
+    {
+     "label": "Input",
+     "value": "Single AC Type B"
+    },
+    {
+     "label": "Output",
+     "value": "Single AC Type B"
+    }
+   ]
+  },
+  {
+   "id": "ch27",
+   "name": " Edrive PSW1800 36V",
+   "brand": "Edrive",
+   "keywords": [
+    "PSW1800",
+    "charger",
+    "36V"
+   ],
+   "image": "PSW1800-36V-kDgtp2ti.webp",
+   "text": "The EDrive PSW is the lightest and most compact charger in the high-frequency charger range. If you are looking for a high-frequency charger for smaller applications, the EDrive PSW will most probably be the best choice. This is certainly the case when the power required is no higher than 2 kW. Operation of the appliance is extremely simple. If required one can use different options including the Multiprogrammer Top II with which you can read or program the charger.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "36 V"
+    }
+   ]
+  },
+  {
+   "id": "ch28",
+   "name": " Edrive PSW1800 48V",
+   "brand": "Edrive",
+   "keywords": [
+    "PSW1800",
+    "charger",
+    "36V"
+   ],
+   "image": "PSW1800-36V-kDgtp2ti.webp",
+   "text": "The EDrive PSW is the lightest and most compact charger in the high-frequency charger range. If you are looking for a high-frequency charger for smaller applications, the EDrive PSW will most probably be the best choice. This is certainly the case when the power required is no higher than 2 kW. Operation of the appliance is extremely simple. If required one can use different options including the Multiprogrammer Top II with which you can read or program the charger.",
+   "specs": [
+    {
+     "label": "Line Voltage",
+     "value": "48 V"
+    }
+   ]
+  },
+  {
+   "id": "ch29",
+   "name": "ECOBAT EBC1 6/12V 1A CHARGER",
+   "brand": "Ecobat",
+   "keywords": [
+    "12v",
+    "tester",
+    "1a",
+    "charger",
+    "ebc1"
+   ],
+   "image": "EBC1-WDxQYfd_.webp",
+   "text": "The ECOBAT EBC1 is an intelligent battery charger and maintainer for 6V and 12V batteries. Designed for classic vehicles, motorcycles, cars, and light commercial vehicles. Compatible with lead-acid, AGM and gel batteries.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6 / 12 V"
+    },
+    {
+     "label": "Charge Current",
+     "value": " max 1 A"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid, AGM, Gel"
+    },
+    {
+     "label": "IP Protection",
+     "value": "IP65"
+    }
+   ]
+  },
+  {
+   "id": "ch30",
+   "name": "ECOBAT EBC4 6/12V 4A CHARGER",
+   "brand": "Ecobat",
+   "keywords": [
+    "12v",
+    "tester",
+    "4a",
+    "charger",
+    "ebc4",
+    "waterproof",
+    "ip65"
+   ],
+   "image": "EBC4--BLWlYlbb.webp",
+   "text": "The ECOBAT EBC4 is designed to charge Lead-acid, calcium/wet, AGM, Gel and Start-Stop batteries.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6 / 12 V"
+    },
+    {
+     "label": "Charge Current",
+     "value": " max 4 A"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid, AGM, Gel, Start-Stop"
+    },
+    {
+     "label": "IP Protection",
+     "value": "IP65"
+    }
+   ]
+  },
+  {
+   "id": "ch31",
+   "name": "ECOBAT EBC8 6/12V 8A CHARGER",
+   "brand": "Ecobat",
+   "keywords": [
+    "12v",
+    "tester",
+    "8a",
+    "charger",
+    "ebc8",
+    "waterproof",
+    "ip65"
+   ],
+   "image": "EBC8-CY20YNKk.webp",
+   "text": "The ECOBAT EBC8 is designed to charge Lead-acid, calcium/wet, AGM, Gel and Start-Stop batteries.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6 / 12 V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "2A(min) - 8A(max) "
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid, AGM, Gel, Start-Stop"
+    },
+    {
+     "label": "IP Protection",
+     "value": "IP65"
+    }
+   ]
+  },
+  {
+   "id": "ch32",
+   "name": "ECOBAT EBC16 12/24V 16A CHARGER",
+   "brand": "Ecobat",
+   "keywords": [
+    "12v",
+    "tester",
+    "16a",
+    "charger",
+    "ebc16",
+    "waterproof",
+    "ip65"
+   ],
+   "image": "EBC16-_SXwA1Pa.webp",
+   "text": "The ECOBAT EBC16 is designed to charge Lead-acid, calcium/wet, AGM, Gel and Start-Stop batteries.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12/24V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "4A(min) - 8A - 16A(max"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid, AGM, Gel, Start-Stop"
+    },
+    {
+     "label": "IP Protection",
+     "value": "IP65"
+    }
+   ]
+  },
+  {
+   "id": "ch33",
+   "name": "ECOBAT EBC25 12/24V 25A CHARGER",
+   "brand": "Ecobat",
+   "keywords": [
+    "12v",
+    "24v",
+    "tester",
+    "16a",
+    "charger",
+    "ebc25",
+    "waterproof",
+    "ip20"
+   ],
+   "image": "EBC25-QMgtbGEx.png",
+   "text": "The ECOBAT EBC25 is designed to charge Lead-acid, calcium/wet, AGM, Gel and Start-Stop batteries.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6 / 12 V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "5A(min) - 12.5A - 25A(max)"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid, AGM, Gel, Start-Stop"
+    },
+    {
+     "label": "IP Protection",
+     "value": "IP20"
+    }
+   ]
+  },
+  {
+   "id": "ch34",
+   "name": "Zenith ZHF2460 High Frequency charger 24V 60A",
+   "brand": "Zenith",
+   "keywords": [
+    "24v",
+    "tester",
+    "60a",
+    "charger",
+    "zhf2460",
+    "zenith"
+   ],
+   "image": "ZHF2460-BLHhHOzz.webp",
+   "text": "The Zenith High Frequency Charger 24V 60A ZHF2460 is a high-quality charger designed for charging applications that require a current output of 60-69 A.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "24V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "60A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x175x100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "3.9kg"
+    }
+   ]
+  },
+  {
+   "id": "ch35",
+   "name": "Zenith ZHF3620 High Frequency charger 36V 20A",
+   "brand": "Zenith",
+   "keywords": [
+    "36",
+    "tester",
+    "20a",
+    "charger",
+    "zhf3620",
+    "zenith"
+   ],
+   "image": "ZHF2460-BLHhHOzz.webp",
+   "text": "The Zenith High Frequency Charger 36V 20A ZHF3620 is a high-quality charger designed for charging applications that require a current output of 60-69 A.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "36V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "20A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "259x146x181 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "2.3kg"
+    }
+   ]
+  },
+  {
+   "id": "ch36",
+   "name": "Zenith ZHF3640 High Frequency charger 36V 40A",
+   "brand": "Zenith",
+   "keywords": [
+    "36",
+    "tester",
+    "40a",
+    "charger",
+    "zhf3640",
+    "zenith"
+   ],
+   "image": "ZHF2460-BLHhHOzz.webp",
+   "text": "The Zenith High Frequency Charger 36V 40A ZHF3640 is a high-quality charger designed for charging applications that require a current output of 60-69 A.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "36V"
+    },
+    {
+     "label": "Charge Current",
+     "value": "40A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x175x100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "3.9kg"
+    }
+   ]
+  }
+ ],
+ "automotive": [
+  {
+   "id": "au1",
+   "name": "VMF EFB575730",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "starting",
+    "vehicle",
+    "vmf",
+    "efb",
+    "start-stop"
+   ],
+   "image": "autoVmfEFB575730-5rZTB3Tg.webp",
+   "text": "Enhanced Flooded Battery (EFB) for start-stop systems, with a cold-test current of 730A and B13 hold-down type. Designed with a polyester scrim on the positive plate for enhanced charge acceptance, cycle life, and resistance to deep cycling.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-EFB"
+    },
+    {
+     "label": "Capacity",
+     "value": "75 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "730 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "315x174x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "au2",
+   "name": "Varta Silver Dynamic AGM-L5",
+   "brand": "Varta",
+   "keywords": [
+    "automotive",
+    "silver",
+    "cold-start",
+    "Varta"
+   ],
+   "image": "autoVarta_a5--dmSa6ge.webp",
+   "text": "Suitable for all vehicles with start-stop systems – kicks in earlier, works harder, lasts longer (part of OE design ensuring highest fuel savings in start-stop systems).",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "95 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "850 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "353×175×190 mm"
+    }
+   ]
+  },
+  {
+   "id": "au5",
+   "name": "VMF Truckline 63547 HD 135Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "truckline",
+    "cold-start",
+    "vmf",
+    "commercial"
+   ],
+   "image": "autoVmf_truckline-TGC2Bai6.webp",
+   "text": "Truckline batteries are specifically designed for commercial vehicles with standard energy needs, such as distribution vehicles and agricultural vehicles.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead Acid (wet)"
+    },
+    {
+     "label": "Capacity",
+     "value": "135 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "720 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "514x189x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au4",
+   "name": "VARTA A4 (H15) Silver Dynamic AGM XEV",
+   "brand": "Varta",
+   "keywords": [
+    "xev",
+    "agm",
+    "Varta",
+    "silver dynamic"
+   ],
+   "image": "automotiveVartaH15-B8jNJ4Zy.webp",
+   "text": "Premium Absorbent Glass Mat (AGM) battery designed for high-performance vehicles, luxury models, and hybrid or electric vehicles (xEVs).",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "105 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "950 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "394x175x190 mm"
+    }
+   ]
+  },
+  {
+   "id": "au7",
+   "name": "[53520] VMF 35",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "53520-CaxJTcfG.webp",
+   "text": "VMF Calcium SMF 12V 35 AH",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "330 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "187x127x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au6",
+   "name": "[53520] VMF B19LS",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "green"
+   ],
+   "image": "autoVmf_truckline-TGC2Bai6.webp",
+   "text": "Reliable starting power with X-Frame Technology.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "300 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "187x127x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au8",
+   "name": "[53522] VMF B19 RS",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "53522-CflxeWIL.webp",
+   "text": "VMF Calcium SMF 12V 35Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "330 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "187x127x227 mm"
+    }
+   ]
+  },
+  {
+   "id": "au9",
+   "name": "[53587] VMF B19FLS",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "53587-DgqN-PqE.webp",
+   "text": "VMF Calcium SMF 12V 35Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "CCA",
+     "value": "300 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "187x127x227 mm"
+    }
+   ]
+  },
+  {
+   "id": "au10",
+   "name": "VMF 54018",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54018-CYOB1_3i.webp",
+   "text": "VMF Calcium SMF 12V 40Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "40 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x175x190 mm"
+    }
+   ]
+  },
+  {
+   "id": "au11",
+   "name": "[54464] VMF 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54464-CesSP1-c.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "480 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "207x175x190 mm"
+    }
+   ]
+  },
+  {
+   "id": "au12",
+   "name": "[54465] VMF 44",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54465-C0nbhijC.webp",
+   "text": "VMF Calcium SMF 12V 44Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "44 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "480 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "207x175x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "au13",
+   "name": "[54523A] VMF 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54523-BCWzG6Gq.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au14",
+   "name": "[54523] VMF 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54523-BCWzG6Gq.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "350 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au15",
+   "name": "[54524] VMF B24R 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54524-Cn85-eIw.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "350 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "au16",
+   "name": "VMF 45 - 54551",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54551-B1JiB7Co.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "350 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x227 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au17",
+   "name": "[54584A] VMF 55",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54584-Cqksi2Vk.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x227 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au18",
+   "name": "[54584] VMF 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54584-Cqksi2Vk.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "350 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "238x129x227 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au19",
+   "name": "[54587] VMF 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "54587-B2FQQml1.webp",
+   "text": "VMF Calcium SMF 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "420 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "187x127x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au20",
+   "name": "[55041] VMF 50",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "55041-Ci5JH1xk.webp",
+   "text": "VMF Calcium SMF 12V 50Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "50 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "450 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "200x172x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au21",
+   "name": "[55426] VMF 54",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf"
+   ],
+   "image": "55426-CyooRHRM.webp",
+   "text": "VMF Calcium SMF 12V 54Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "53 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "490 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x175 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au22",
+   "name": "[55559] VMF 55",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "55559"
+   ],
+   "image": "55559-DmNOIJP8.webp",
+   "text": "VMF Calcium SMF 12V 56Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "56 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au23",
+   "name": "[55565] VMF 56",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "55565",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 55Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "56 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au24",
+   "name": "[55717] VMF 57",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "55717"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 58",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "560 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "236x182x178 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au25",
+   "name": "[56010] VMF 75",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "bci",
+    "56010"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 75",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "75 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "630 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "230x179x180 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au26",
+   "name": "[56029] VMF 60",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "56029"
+   ],
+   "image": "56029-BGeE1lh1.webp",
+   "text": "VMF Calcium SMF 12V BCI 34",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "550 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "260x172x200 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au27",
+   "name": "[56068B1] VMF 60",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "56068B1"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 60Ah B1",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "230x172x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au28",
+   "name": "[56068] VMF 60",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "56068",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 60Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "550 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "232x173x225 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au29",
+   "name": "[56069] VMF 60",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "56069",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 60Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "550 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "232x173x225 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au30",
+   "name": "[56077] VMF 60",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "56077",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 60Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "570 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x175 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au31",
+   "name": "[56219] VMF 62",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "56219",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 62Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "62 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "600 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au32",
+   "name": "[56526] VMF 55",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "56526"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 85R(86)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "55 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "230x172x200 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au33",
+   "name": "[57010] VMF 80",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "57010",
+    "sidepole"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 78",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "750 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "260x179x180 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au34",
+   "name": "[57024] VMF 70",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "57024",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 70Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "610 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "261x175x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au35",
+   "name": "[57029] VMF 70",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "57029",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 70Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "610 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "261x175x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au36",
+   "name": "[57113] VMF 72",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "57113",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 72Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "72 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "750 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "278x175x175 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au37",
+   "name": "[57219] VMF 70",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "57219",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 70Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "700 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "278x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au38",
+   "name": "[57412] VMF 74",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "57412",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 74Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "74 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "750 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "278x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au39",
+   "name": "[58035] VMF 80",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "58035",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 80Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "790 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "315x175x175 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au40",
+   "name": "[59065] VMF 90",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "59065"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 65",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "90 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "750 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "296x187x191 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au41",
+   "name": "[60032] VMF 100",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "60032",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 100Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "100 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "880 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "306x173x225 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au42",
+   "name": "[60033] VMF 100",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "60033",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 100Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "100 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "880 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "306x173x225 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au43",
+   "name": "[60038] VMF 100",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "60038",
+    "smf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V 100Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "100 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "880 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "353x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au44",
+   "name": "[60801] VMF 105",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "vmf",
+    "calcium",
+    "smf",
+    "60801",
+    "screw"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Calcium SMF 12V BCI 31S",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "105 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "860 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x172x240 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "Calcium SMF"
+    }
+   ]
+  },
+  {
+   "id": "au45",
+   "name": "[63539] Truckline 135",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "63539",
+    "vmf",
+    "truckline"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Truckline 12V 135Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "135 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1050 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "514x175x210 mm"
+    }
+   ]
+  },
+  {
+   "id": "au46",
+   "name": "[68011] Truckline 180",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "68011",
+    "vmf",
+    "truckline"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "VMF Truckline 12V 180Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "180 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1490 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "510x223x223 mm"
+    }
+   ]
+  },
+  {
+   "id": "au47",
+   "name": "[AGM545350R] VMF AGM start-stop 12V 45",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM545350R",
+    "vmf",
+    "agm",
+    "start",
+    "stop",
+    "start-stop"
+   ],
+   "image": "AGM545350R-BTZw7gpQ.webp",
+   "text": "VMF AGM start-stop 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "236x125x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au48",
+   "name": "[AGM545350] VMF AGM start-stop 12V 45Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM545350",
+    "vmf",
+    "agm",
+    "start",
+    "stop",
+    "start-stop"
+   ],
+   "image": "AGM545350-cHdXNro0.webp",
+   "text": "VMF AGM start-stop 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "236x125x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au49",
+   "name": "[AGM550540] VMF AGM start-stop 12V 50Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM550540",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM550540-DalKXBeJ.webp",
+   "text": "VMF AGM start-stop 12V 50Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "50 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "540"
+    },
+    {
+     "label": "Dimensions",
+     "value": "207x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au50",
+   "name": "[AGM560520] VMF AGM start-stop 12V 60Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM560520",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM560520-CQ2iQRJr.webp",
+   "text": "VMF AGM start-stop 12V 60Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "520"
+    },
+    {
+     "label": "Dimensions",
+     "value": "232x175x225 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au51",
+   "name": "[AGM560680] VMF AGM start-stop 12V 60Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM560680",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM560680-YCczNytJ.webp",
+   "text": "VMF AGM start-stop 12V 60Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "60 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "680"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x174x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au52",
+   "name": "[AGM570760] VMF AGM start-stop 70",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM570760",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM570760-CZsNyqRP.webp",
+   "text": "VMF AGM start-stop 12V 70Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "277x174x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au53",
+   "name": "[AGM575720R] VMF AGM start-stop 12V 75Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM575720R",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM575720R-JJGPqDX-.webp",
+   "text": "VMF AGM start-stop 12V 75Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "75 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "720"
+    },
+    {
+     "label": "Dimensions",
+     "value": "260x172x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au54",
+   "name": "[AGM580800R] VMF AGM start-stop 12V 80Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM580800R",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM580800R-Cac-a-WN.webp",
+   "text": "VMF AGM start-stop 12V 80Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800"
+    },
+    {
+     "label": "Dimensions",
+     "value": "314x174x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au55",
+   "name": "[AGM580800] VMF AGM start-stop 80",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM580800",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM580800-BP4U6JKv.webp",
+   "text": "VMF AGM start-stop 12V 80Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "315x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au56",
+   "name": "[AGM595850] VMF AGM start-stop 95",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM595850",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM595850-9-Co6uhU.webp",
+   "text": "VMF AGM start-stop 12V 95Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "95 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "850 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "353x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au57",
+   "name": "[AGM605950] VMF AGM start-stop 105",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "AGM605950",
+    "vmf",
+    "agm",
+    "start",
+    "stop"
+   ],
+   "image": "AGM605950-B-KziHgM.webp",
+   "text": "VMF AGM start-stop 12V 105Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "105 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "950 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "393x174x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au58",
+   "name": "[AUX1] VARTA SILVER dynamic Auxiliary",
+   "brand": "Varta",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "Varta",
+    "dynamic",
+    "aux",
+    "silver"
+   ],
+   "image": "aux1-D-Cz1wnJ.webp",
+   "text": "VARTA Dynamic AUX 12v 35Ah - (535106052)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "212x175x140 mm"
+    }
+   ]
+  },
+  {
+   "id": "au59",
+   "name": "[C6] VARTA SILVER dynamic 52",
+   "brand": "Varta",
+   "keywords": [
+    "automotive",
+    "c6",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-C6-Bwaxumia.webp",
+   "text": "VARTA Dynamic SLI 12v 52Ah - (552401052)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "52 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "520 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "207x175x175 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  },
+  {
+   "id": "au60",
+   "name": "[D15] VARTA SILVER dynamic 62",
+   "brand": "Varta",
+   "keywords": [
+    "62",
+    "d15",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-D15-Co8NcHY5.webp",
+   "text": "VARTA Dynamic SLI 12v 63Ah - (563400061)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "63 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "610 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "242x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  },
+  {
+   "id": "au61",
+   "name": "[E39] VARTA SILVER Dynamic 70",
+   "brand": "Varta",
+   "keywords": [
+    "automotive",
+    "e39",
+    "Varta",
+    "dynamic",
+    "agm",
+    "silver",
+    "xev",
+    "70"
+   ],
+   "image": "VARTA-E39-IqeJ4d3J.webp",
+   "text": "VARTA Silver Dynamic AGM XEV Ready A7 (E39)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "278x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au62",
+   "name": "[E44] VARTA SILVER dynamic 77",
+   "brand": "Varta",
+   "keywords": [
+    "e44",
+    "77",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-E44-CARQutzy.webp",
+   "text": "VARTA Dynamic SLI 12v 77Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "77 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "780 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "278x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  },
+  {
+   "id": "au63",
+   "name": "[EFB545410] VMF EFB start-stop 12V 45Ah",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "EFB545410",
+    "vmf",
+    "efb",
+    "start",
+    "stop",
+    "start-stop",
+    "start stop"
+   ],
+   "image": "EFB545410-BN4C9BFf.webp",
+   "text": "VMF EFB start-stop 12V 45Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "234x127x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "EFB"
+    }
+   ]
+  },
+  {
+   "id": "au64",
+   "name": "[EFB568730] VMF EFB start-stop 70",
+   "brand": "VMF",
+   "keywords": [
+    "automotive",
+    "EFB568730",
+    "vmf",
+    "efb",
+    "start",
+    "stop",
+    "start-stop",
+    "start stop"
+   ],
+   "image": "EFB568730-BaJgt7LJ.webp",
+   "text": "VMF EFB start-stop 12V 68Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "68 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "740 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "257x172x220 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "EFB"
+    }
+   ]
+  },
+  {
+   "id": "au65",
+   "name": "[F19] VARTA SILVER dynamic 85",
+   "brand": "Varta",
+   "keywords": [
+    "85",
+    "f19",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-F19-6_FYy404.webp",
+   "text": "VARTA Dynamic SLI 12v 85Ah - (585400080)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "85 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "860 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "315x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  },
+  {
+   "id": "au66",
+   "name": "[F21] VARTA SILVER dynamic 80",
+   "brand": "Varta",
+   "keywords": [
+    "80",
+    "f21",
+    "Varta",
+    "dynamic",
+    "agm",
+    "silver",
+    "xev",
+    "ready"
+   ],
+   "image": "VARTA-A6-F21-CWu_Nj5Y.webp",
+   "text": "VARTA Silver Dynamic AGM XEV Ready A6 (F21)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "860 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "315x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au67",
+   "name": "[G14] VARTA SILVER (A5) dynamic 95",
+   "brand": "Varta",
+   "keywords": [
+    "g14",
+    "a5",
+    "Varta",
+    "dynamic",
+    "agm",
+    "silver",
+    "95"
+   ],
+   "image": "VARTA-A5-G14-msPvAZ9X.webp",
+   "text": "VARTA Dynamic AGM 12v 95Ah - (595901085)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "95 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "910 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "353x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au68",
+   "name": "[H15] VARTA SILVER dynamic 105",
+   "brand": "Varta",
+   "keywords": [
+    "h15",
+    "cold-start",
+    "Varta",
+    "dynamic",
+    "agm",
+    "silver",
+    "xev",
+    "ready"
+   ],
+   "image": "VARTA-A4-H15-Db25XuSH.webp",
+   "text": "VARTA Silver Dynamic AGM XEV Ready A4 (H15)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "105A Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1030 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "394x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    }
+   ]
+  },
+  {
+   "id": "au69",
+   "name": "[H3] VARTA SILVER dynamic 100",
+   "brand": "Varta",
+   "keywords": [
+    "h3",
+    "100",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-H3-CF2KXH6P.webp",
+   "text": "VARTA Dynamic SLI 12v 100Ah - (600402083)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "100 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "890 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "353x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  },
+  {
+   "id": "au70",
+   "name": "[RTS4.2] Optima Red Top 50",
+   "brand": "Optima",
+   "keywords": [
+    "automotive",
+    "cold-start",
+    "optima",
+    "red",
+    "RTS4.2"
+   ],
+   "image": "RTS4.2-D090kaa_.webp",
+   "text": "OPTIMA RED TOP 50AH RT S-4.2L",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "50 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "875 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "254x172x200 mm"
+    }
+   ]
+  },
+  {
+   "id": "au71",
+   "name": "[SHD 63539] Dynac Pro SHD 63539 135",
+   "brand": "Dynac",
+   "keywords": [
+    "63539",
+    "cold-start",
+    "dynac",
+    "pro",
+    "shd"
+   ],
+   "image": "dynac63539-BuI1sVKy.png",
+   "text": "Dynac Pro SHD 63539 135Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "135 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1000 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "511x175x210 mm"
+    }
+   ]
+  },
+  {
+   "id": "au72",
+   "name": "[U1] VMF 25",
+   "brand": "VMF",
+   "keywords": [
+    "u1",
+    "25",
+    "vmf",
+    "sportline",
+    "smf"
+   ],
+   "image": "VMF-U1-w0_1NkWI.webp",
+   "text": "VMF Sportline SMF 12V 30Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "30 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "250 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x132x186 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SMF"
+    }
+   ]
+  },
+  {
+   "id": "au73",
+   "name": "[VMF165M] VMF Sportline SMF 165",
+   "brand": "VMF",
+   "keywords": [
+    "VMF165M",
+    "165",
+    "vmf",
+    "sportline",
+    "smf"
+   ],
+   "image": "VMF165M-7m0Mi2Fk.webp",
+   "text": "VMF Sportline SMF 12V 165Ah",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "165 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1000 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "506x212x230 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SMF"
+    }
+   ]
+  },
+  {
+   "id": "au74",
+   "name": "[i1] VARTA SILVER dynamic 110",
+   "brand": "Varta",
+   "keywords": [
+    "i1",
+    "110",
+    "Varta",
+    "dynamic",
+    "sli",
+    "silver"
+   ],
+   "image": "VARTA-i1-BiM2h0RN.webp",
+   "text": "VARTA Dynamic SLI 12v 110Ah - (610402092)",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Capacity",
+     "value": "110 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "990 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "393x175x190 mm"
+    },
+    {
+     "label": "Technology",
+     "value": "SLI"
+    }
+   ]
+  }
+ ],
+ "motorcycle": [
+  {
+   "id": "mo1",
+   "name": "Landport YTX20HL-BS",
+   "brand": "VMF",
+   "keywords": [
+    "motorcycle",
+    "agm",
+    "vibration",
+    "bike",
+    "vmf"
+   ],
+   "image": "landport MB-YTX20HL-BS-C39IkuxM.webp",
+   "text": "High-Performance Motorcycle Battery - Maintenance-free AGM technology designed for vibration resistance.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "18 Ah"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "CCA",
+     "value": "330 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x81x154 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo2",
+   "name": "YTR4A-BS",
+   "brand": "Varta",
+   "keywords": [
+    "motorcycle",
+    "starting",
+    "power",
+    "Varta"
+   ],
+   "image": "varta-ytr4a-bs-Bb_LReji.webp",
+   "text": "Premium Motorcycle Starting Battery - Reliable power delivery with excellent cold cranking amps for quick starts.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "2.3 Ah"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "CCA",
+     "value": "30 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "113x48x85 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo3",
+   "name": "VMF-YTX7A-BS",
+   "brand": "VMF",
+   "keywords": [
+    "motorcycle",
+    "sport",
+    "racing",
+    "lightweight",
+    "vmf"
+   ],
+   "image": "VMF-YTX7A-BS-B_T7Dqzz.webp",
+   "text": "Sport Bike Battery Solution - Lightweight design with powerful performance for racing and sport applications.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "6 Ah"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "CCA",
+     "value": "105 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x94 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo4",
+   "name": "Landport MB YTX7A-4",
+   "brand": "Landport",
+   "keywords": [
+    "motorcycle",
+    "lithium",
+    "lightweight",
+    "landport"
+   ],
+   "image": "landport MB-YTX7A-4-B_thiZG7.webp",
+   "text": "Starter battery with AGM technology. Leak-proof and maintenance free. Can be installed in tilted position up to 90°",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Capacity",
+     "value": "6 Ah"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "CCA",
+     "value": "90 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo79",
+   "name": "YTR4A-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytr4a"
+   ],
+   "image": "varta-ytr4a-bs-Bb_LReji.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "3.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "40 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "114x49x86 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo80",
+   "name": "YTX7A-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx7a"
+   ],
+   "image": "VMF-YTX7A-BS-B_T7Dqzz.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "6.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "115 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x94 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo81",
+   "name": "Landport YTX7A-BS",
+   "brand": "Landport",
+   "keywords": [
+    "110",
+    "6ah",
+    "a",
+    "landport",
+    "motorcycle"
+   ],
+   "image": "YTX7A-BS-4kiyimeh.webp",
+   "text": "AGM starter battery, 100% maintenance-free, with advanced starting power, and is vibration resistant.Can be installed in tilted position up to 45°",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "6.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "105 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo82",
+   "name": "Landport YTX7A-4",
+   "brand": "Landport",
+   "keywords": [
+    "6ah",
+    "45",
+    "landport",
+    "motorcycle",
+    "sla"
+   ],
+   "image": "landport MB-YTX7A-4-B_thiZG7.webp",
+   "text": "starter battery with AGM technology. pre-charged and comes with a fitting acid pack. This lead-acid battery is, after filling and charging, 100% maintenance free and leakproof. Can be installed in tilted position up to 45°. ",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "6.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "105 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo5",
+   "name": "YT7B-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "yt7b"
+   ],
+   "image": "VMF-YTX7A-BS-B_T7Dqzz.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "6.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "120 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x65x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo6",
+   "name": "Landport LT7B-4",
+   "brand": "Landport",
+   "keywords": [
+    "5ah",
+    "6",
+    "90",
+    "a",
+    "landport",
+    "motorcycle",
+    "sla"
+   ],
+   "image": "lp-lt7b-4-n6QKyifN.webp",
+   "text": "starter battery with gel technology. The LT7B-4 starter battery is already factory activated and therefore ready to use. 100% leak-proof and can be installed in tilted position up to 90°.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "6.5 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "100 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x66x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo7",
+   "name": "YTX9-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "YTX9-BS"
+   ],
+   "image": "VMF-YTX9-BS-COiBf2GW.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "135 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x105 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo8",
+   "name": "Landport LT9B-4",
+   "brand": "Landport",
+   "keywords": [
+    "8ah",
+    "a",
+    "landport",
+    "motorcycle",
+    "90"
+   ],
+   "image": "lp-lt7b-4-n6QKyifN.webp",
+   "text": "This starter battery is already factory activated (filled and charged) and therefore ready to use. 100% leak-proof and can be installed in tilted position up to 90°.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "GEL"
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "90 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x70x105 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo9",
+   "name": "YT9B-4",
+   "brand": "VMF",
+   "keywords": [
+    "4",
+    "motorcycle",
+    "yt9b"
+   ],
+   "image": "50988-BBEp7MaW.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "130 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x70x105 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo10",
+   "name": "YTX9-BS FA",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "fa",
+    "motorcycle",
+    "ytx9"
+   ],
+   "image": "50822-B0vRW64k.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "145 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151x87x106 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo11",
+   "name": "YB9-B",
+   "brand": "VMF",
+   "keywords": [
+    "b",
+    "motorcycle",
+    "yb9"
+   ],
+   "image": "50914-BvIl_qMa.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "9.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "125 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "135x75x139 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo12",
+   "name": "YTX9A-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx9a"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "9.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "120 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "135x76x139 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo13",
+   "name": "Landport YTX9A-BS",
+   "brand": "Landport",
+   "keywords": [
+    "140",
+    "9ah",
+    "a",
+    "landport",
+    "motorcycle"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "9.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "150 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "135x75x139 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo14",
+   "name": "Landport YTX9A-4",
+   "brand": "Landport",
+   "keywords": [
+    "120",
+    "9ah",
+    "landport",
+    "motorcycle",
+    "sla",
+    "yb9b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "9.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "130 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "135x75x138 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo15",
+   "name": "Varta YT9B-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "Varta",
+    "yt9b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "9.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "125 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "149x70x105 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo16",
+   "name": "YTZ10S-CTZ10S",
+   "brand": "VMF",
+   "keywords": [
+    "ctz10s",
+    "motorcycle",
+    "ytz10s"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.6 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo17",
+   "name": "Landport YTZ10-S",
+   "brand": "Landport",
+   "keywords": [
+    "190",
+    "9ah",
+    "landport",
+    "motorcycle",
+    "sla"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.6 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x88x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo18",
+   "name": "YTX12A-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx12a"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "10.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "180 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x106 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo19",
+   "name": "YTX12-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx12"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "10.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "200 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x131 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo20",
+   "name": "YB12A-A",
+   "brand": "VMF",
+   "keywords": [
+    "a",
+    "motorcycle",
+    "yb12a"
+   ],
+   "image": "51211-kP3Pvs7L.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "170 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "134x80x160 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo21",
+   "name": "Landport YTX14-4",
+   "brand": "Landport",
+   "keywords": [
+    "12ah",
+    "200",
+    "landport",
+    "motorcycle",
+    "sla"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "220 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x145 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo22",
+   "name": "YTX14-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14"
+   ],
+   "image": "51214-BzEYW84r.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "220 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo23",
+   "name": "YTX14 (FA)",
+   "brand": "VMF",
+   "keywords": [
+    "fa",
+    "motorcycle",
+    "ytx14"
+   ],
+   "image": "51480-CP7kqikW.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "220 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo24",
+   "name": "YTZ12S",
+   "brand": "VMF",
+   "keywords": [
+    "motorcycle",
+    "ytz12s"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "11.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "230 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x110 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo25",
+   "name": "YT12B-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "yt12b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "10.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "230 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x70x130 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo26",
+   "name": "Landport YT12B-4",
+   "brand": "Landport",
+   "keywords": [
+    "10ah",
+    "175",
+    "a",
+    "landport",
+    "motorcycle",
+    "sla"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "10.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "195 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x70x130 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo27",
+   "name": "VARTA AGM T12B-4 / T12B-BS",
+   "brand": "Varta",
+   "keywords": [
+    "4",
+    "agm",
+    "bs",
+    "motorcycle",
+    "t12b",
+    "Varta"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "235 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151x70x131 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo28",
+   "name": "YTX16-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx16"
+   ],
+   "image": "51401-CPS8Zr2O.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "250 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo29",
+   "name": "Varta YTX16-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "Varta",
+    "ytx16"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "230 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo30",
+   "name": "YTX16-BS-1",
+   "brand": "VMF",
+   "keywords": [
+    "1",
+    "bs",
+    "motorcycle",
+    "ytx16"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "250 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo31",
+   "name": "Landport YTX16-BS-1",
+   "brand": "Landport",
+   "keywords": [
+    "14ah",
+    "220",
+    "a",
+    "landport",
+    "motorcycle"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "240 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x88x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo32",
+   "name": "YTX14AH-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14ah"
+   ],
+   "image": "51480-CP7kqikW.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "13.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "240 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "134x89x166 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo33",
+   "name": "YTZ14-S",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14h"
+   ],
+   "image": "51488-_YhSAHYI.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "240 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo34",
+   "name": "YTX15-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx15"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "13.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "240 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo35",
+   "name": "YB14-A2",
+   "brand": "VMF",
+   "keywords": [
+    "a2",
+    "motorcycle",
+    "yb14"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "170 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "136x91x168 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo36",
+   "name": "YB14L-A2",
+   "brand": "VMF",
+   "keywords": [
+    "a2",
+    "motorcycle",
+    "yb14l"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "14.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "170 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "136x91x168 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo37",
+   "name": "YTX14AH-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14ah"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "13.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "240 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "134x89x166 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo38",
+   "name": "YTX14-BS-3",
+   "brand": "VMF",
+   "keywords": [
+    "3",
+    "bs",
+    "motorcycle",
+    "ytx14"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "220 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo39",
+   "name": "YTX16CL-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx16cl"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "250 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x100x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo40",
+   "name": "YTX20CH-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20ch"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "290 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo41",
+   "name": "YTX20L-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20l"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "290 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo42",
+   "name": "YB16L-B",
+   "brand": "VMF",
+   "keywords": [
+    "b",
+    "motorcycle",
+    "yb16l"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x90x162 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo43",
+   "name": "YB16AL-A2",
+   "brand": "VMF",
+   "keywords": [
+    "a2",
+    "motorcycle",
+    "yb16al"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x70x162 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo44",
+   "name": "YTX24-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx24"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "21.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "310 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo45",
+   "name": "YB16B-A",
+   "brand": "VMF",
+   "keywords": [
+    "a",
+    "b",
+    "motorcycle",
+    "yb16b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "162x100x170 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo46",
+   "name": "YB16B-A1",
+   "brand": "VMF",
+   "keywords": [
+    "a1",
+    "b",
+    "motorcycle",
+    "yb16b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "162x100x170 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo47",
+   "name": "YB16C-A",
+   "brand": "VMF",
+   "keywords": [
+    "a",
+    "c",
+    "motorcycle",
+    "yb16"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "19.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "260 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x100x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo48",
+   "name": "YTX20-BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20"
+   ],
+   "image": "51802-CoBR9gFa.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "290 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo49",
+   "name": "YTX20CH-BS",
+   "brand": "VMF",
+   "keywords": [
+    "a",
+    "b",
+    "motorcycle",
+    "yb16b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "162x100x170 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo50",
+   "name": "YB3L-A",
+   "brand": "VMF",
+   "keywords": [
+    "b",
+    "motorcycle",
+    "yb16l"
+   ],
+   "image": "50312-BoQVce9w.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x90x162 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo51",
+   "name": "YTX5L-BS",
+   "brand": "VMF",
+   "keywords": [
+    "a2",
+    "motorcycle",
+    "yb16l"
+   ],
+   "image": "50412-BUawOvLp.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x70x162 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo52",
+   "name": "Varta YTX5L-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20hl"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "310 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo53",
+   "name": "YTX4L-BS",
+   "brand": "VMF",
+   "keywords": [
+    "18ah",
+    "310",
+    "bs",
+    "landport",
+    "motorcycle",
+    "ytx20hl"
+   ],
+   "image": "50496-BsiBBBVF.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "330 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x154 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo54",
+   "name": "MB YTX4L-BS",
+   "brand": "Landport",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx24hl"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "21.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "310 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo55",
+   "name": "YB4L-A",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20hl"
+   ],
+   "image": "50498-DXueCQbB.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "310 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo56",
+   "name": "YB5L-B",
+   "brand": "VMF",
+   "keywords": [
+    "1",
+    "bs",
+    "motorcycle",
+    "ytx20ch"
+   ],
+   "image": "50512-DMnCLmSC.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "290 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x161 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo57",
+   "name": "YTX20HL-BS",
+   "brand": "Landport",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20hl"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "290 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo58",
+   "name": "12Y16A-3B",
+   "brand": "VMF",
+   "keywords": [
+    "b",
+    "motorcycle",
+    "12Y16A-3B"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "4.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "56 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "121x71x93 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo59",
+   "name": "YB16CL-B BS",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytr4a"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "3.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "40 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "114x49x86 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo60",
+   "name": "CTZ19-S",
+   "brand": "VMF",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytr4a"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "3.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "40 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "114x49x86 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo61",
+   "name": "Landport 22Ah 230 A SLA",
+   "brand": "Landport",
+   "keywords": [
+    "bs",
+    "motorcycle"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "4.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "80 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "114x71x106 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo62",
+   "name": "Landport AGM 23Ah 300 A",
+   "brand": "Landport",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "landport"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "4.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "80 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "114x71x106 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo63",
+   "name": "YIX30L-BS",
+   "brand": "VMF",
+   "keywords": [
+    "a",
+    "motorcycle",
+    "yb7"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "90 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "134x75x133 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo64",
+   "name": "Varta YTX30L-BS",
+   "brand": "Varta",
+   "keywords": [
+    "Varta",
+    "ytx30l",
+    "motorcycle",
+    "yb7"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "90 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "120x60x130 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo65",
+   "name": "Landport AGM 30AH 400 A YTX30HL-BS",
+   "brand": "Landport",
+   "keywords": [
+    "400a",
+    "landport",
+    "AGM"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "8.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "90 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "134x75x133 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo66",
+   "name": "NLP9 400A LITHIUM POWERSPORT BATTERY",
+   "brand": "NOCO",
+   "keywords": [
+    "lithium",
+    "12v",
+    "400a",
+    "powersport"
+   ],
+   "image": "nlp9-BTmvFu6l.webp",
+   "text": "Introducing the all-new NOCO Lithium NLP9 12V Lithium Powersport Battery, a Group 9 battery, rated at 3Ah (38Wh) and 400-amps of starting power. It's better than lead-acid motorcycle batteries in almost every way: no sulfation, no activation, no acid, no maintenance, no water needed, and it comes fully charged and ready to install.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": "Lithium Iron Phosphate"
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "400 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "149x87x92.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo67",
+   "name": "NLP14 500A LITHIUM POWERSPORT BATTERY",
+   "brand": "NOCO",
+   "keywords": [
+    "group 14",
+    "lithium",
+    "motorcycle",
+    "powersport"
+   ],
+   "image": "nlp14-C1h7jruL.webp",
+   "text": "Introducing the all-new NOCO Lithium NLP14 12V Lithium Powersport Battery, a Group 14 battery, rated at 4Ah (51Wh) and 500-amps of starting power. It's better than lead-acid motorcycle batteries in almost every way: no sulfation, no activation, no acid, no maintenance, no water needed, and it comes fully charged and ready to install",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "4 Amp-Hours / 51.2 Watt-Hours "
+    },
+    {
+     "label": "Technology",
+     "value": "Lithium Iron Phosphate"
+    },
+    {
+     "label": "Capacity",
+     "value": "6.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "500 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "149x87x92.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo68",
+   "name": "NLP20 600A LITHIUM POWERSPORT BATTERY",
+   "brand": "NOCO",
+   "keywords": [
+    "lithium",
+    "600a",
+    "powersport"
+   ],
+   "image": "nlp20-BPKGXK8l.webp",
+   "text": "Introducing the all-new NOCO Lithium NLP20 12V Lithium Powersport Battery, a Group 20 battery, rated at 7Ah (89Wh) and 600-amps of starting power. It's better than lead-acid motorcycle batteries in almost every way: no sulfation, no activation, no acid, no maintenance, no water needed, and it comes fully charged and ready to install.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "7 Amp-Hours / 89.6 Watt-Hours"
+    },
+    {
+     "label": "Technology",
+     "value": "Lithium Iron Phosphate"
+    },
+    {
+     "label": "Capacity",
+     "value": "19 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "600 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x127.5 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo69",
+   "name": "NLP30 700A LITHIUM POWERSPORT BATTERY",
+   "brand": "NOCO",
+   "keywords": [
+    "700a",
+    "lithium",
+    "powersport"
+   ],
+   "image": "nlp30-C3rq57p8.webp",
+   "text": "Introducing the all-new NOCO Lithium NLP30 12V Lithium Powersport Battery, a Group 30 battery, rated at 7.8Ah (99Wh) and 700-amps of starting power. It's better than lead-acid motorcycle batteries in almost every way: no sulfation, no activation, no acid, no maintenance, no water needed, and it comes fully charged and ready to install.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "7.8 Amp-Hours / 99.84 Watt-Hours"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "32 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "700 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "166x126x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo70",
+   "name": "YTX12-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx12"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "10.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "180 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x131 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo71",
+   "name": "YTX14-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "200 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo72",
+   "name": "YTX14H-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx14h"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "12.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "200 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "150x87x146 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo73",
+   "name": "YTX20L-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx20l"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "18.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "270 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo74",
+   "name": "YB16AL-A2",
+   "brand": "Varta",
+   "keywords": [
+    "a2",
+    "motorcycle",
+    "yb16al"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "205x70x162 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo75",
+   "name": "YB16CL-B",
+   "brand": "Varta",
+   "keywords": [
+    "b",
+    "cl",
+    "motorcycle",
+    "yb16"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "19.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "260 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x100x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo76",
+   "name": "YB16B-A",
+   "brand": "Varta",
+   "keywords": [
+    "a",
+    "b",
+    "motorcycle",
+    "yb16b"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "16.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "210 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "162x100x170 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo77",
+   "name": "YB16C-A",
+   "brand": "Varta",
+   "keywords": [
+    "a",
+    "c",
+    "motorcycle",
+    "yb16"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "19.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "260 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x100x175 mm"
+    }
+   ]
+  },
+  {
+   "id": "mo78",
+   "name": "YTX24-BS",
+   "brand": "Varta",
+   "keywords": [
+    "bs",
+    "motorcycle",
+    "ytx24"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12v"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "21.0 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "310 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "175x87x155 mm"
+    }
+   ]
+  }
+ ],
+ "marine": [
+  {
+   "id": "ma1",
+   "name": "[BTDC4.2] Optima Blue Top 55Ah 800 A",
+   "brand": "Optima",
+   "keywords": [
+    "marine",
+    "800 a",
+    "55Ah",
+    "optima",
+    "bluetop",
+    "blue top"
+   ],
+   "image": "BTDC4.2-DGkkz05Z.webp",
+   "text": "The OPTIMA BLUETOP® Battery is a high performance AGM battery with exceptional runtime and more recharges than you would get from a traditional battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "55 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "765 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "254x175x200 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma2",
+   "name": "[BTDC5.0] Optima Blue Top 66Ah 845 A",
+   "brand": "NOCO",
+   "keywords": [
+    "marine",
+    "66Ah",
+    "optima",
+    "845 A"
+   ],
+   "image": "BTDC5.0-BEvEPzgS.webp",
+   "text": "Sealed Maintenance-Free (SMF) battery designed primarily for heavy-duty vehicles like trucks and Marine applications",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "66 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "845 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "309x172x221 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma3",
+   "name": "[BTDC5.5] Optima Blue Top 75Ah 1030 A",
+   "brand": "VMF",
+   "keywords": [
+    "marine",
+    "starting",
+    "deep cycle",
+    "multi-purpose",
+    "vmf"
+   ],
+   "image": "BTDC5.5-BWK8rD3M.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "75 A"
+    },
+    {
+     "label": "CCA",
+     "value": "975 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "325x165x238 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma4",
+   "name": "[PC2150S] ODYSSEY 31M 100AH EXTREME AGM 12V 1150A",
+   "brand": "Odyssey",
+   "keywords": [
+    "marine",
+    "starting",
+    "deep cycle",
+    "multi-purpose",
+    "optima"
+   ],
+   "image": "PC2150S-CEdxYY19.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "100 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1150 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x173x241 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma5",
+   "name": "[VDC31M] VMF Sportline SMF 105Ah 800 A",
+   "brand": "VMF",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "VDC31M-C4dHBQ3q.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "105 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x172x239 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma6",
+   "name": "[VMF225M] VMF Sportline SMF 225Ah 1400 A",
+   "brand": "VMF",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "VMF225M-W0GLSxq4.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "225 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1320 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "509x274x238 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma7",
+   "name": "[VMF24M] VMF Sportline SMF 70Ah 600 A",
+   "brand": "VMF",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "VMF24M-DTgwZRXO.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "SLA-SMF"
+    },
+    {
+     "label": "Capacity",
+     "value": "70 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "540 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "257x172x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma8",
+   "name": "[VMF27M] VMF Sportline SMF 90Ah 720 A",
+   "brand": "VMF",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "VMF27M-CeS40gN4.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid"
+    },
+    {
+     "label": "Capacity",
+     "value": "90 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "510 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "302x172x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma9",
+   "name": "DYNAC 24M 800 A Semi Traction MF",
+   "brand": "Dynac",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "24M-DYNAC-CdknxU1f.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid"
+    },
+    {
+     "label": "Capacity",
+     "value": "80 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "800 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "257x172x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma10",
+   "name": "DYNAC 27M 900 A Semi Traction MF",
+   "brand": "Dynac",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "dync-27m-C5j0Kt2G.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid"
+    },
+    {
+     "label": "Capacity",
+     "value": "90 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "900 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "303x172x220 mm"
+    }
+   ]
+  },
+  {
+   "id": "ma11",
+   "name": "DYNAC 31M 1000 A Semi Traction MF",
+   "brand": "Dynac",
+   "keywords": [
+    "marine",
+    "starting",
+    "SMF",
+    "sportline",
+    "dual purpose",
+    "sla-smf"
+   ],
+   "image": "dynac31-CGRSCXyH.webp",
+   "text": "Deep Cycle battery especially designed for cyclic deep discharge. With the use of extra robust materials and high-quality fleece technology, VMF Deep Cycle batteries achieve 30% more cycles than a standard battery.",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "Lead-Acid"
+    },
+    {
+     "label": "Capacity",
+     "value": "110 Ah"
+    },
+    {
+     "label": "CCA",
+     "value": "1000 A"
+    },
+    {
+     "label": "Dimensions",
+     "value": "330x172x239 mm"
+    }
+   ]
+  }
+ ],
+ "deepCycle": [
+  {
+   "id": "de1",
+   "name": "VMF-SLA1.3-6-0-0",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable"
+   ],
+   "image": "SLA1.3-6-DWNbI_bn.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "1.3 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "97x24x52 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "58 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "0.31 kg"
+    }
+   ]
+  },
+  {
+   "id": "de2",
+   "name": "VMF-SLA5-6-0-0",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable"
+   ],
+   "image": "SLA5-6-JmQkzJDd.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "5 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "70x47x97 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "103 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "0.8 kg"
+    }
+   ]
+  },
+  {
+   "id": "de3",
+   "name": "Landport VRLA 6V 6Ah",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "5 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "70x47x97 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "103 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "0.8 kg"
+    }
+   ]
+  },
+  {
+   "id": "de4",
+   "name": "VMF-SLA7-6-0-0",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "SLA7-6-7N2Bk6O5.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "7 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151x34x94 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "1.15 kg"
+    }
+   ]
+  },
+  {
+   "id": "de5",
+   "name": "VMF-SLA12-6-0-0",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "7 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151x34x94 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "1.15 kg"
+    }
+   ]
+  },
+  {
+   "id": "de6",
+   "name": "Cellpower-cp-0-8-12",
+   "brand": "Cellpower",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "0.8 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "96x25x62 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": "0.4 kg"
+    }
+   ]
+  },
+  {
+   "id": "de7",
+   "name": "Cellpower-cp-1-2-12",
+   "brand": "Cellpower",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "1.2 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "97x43x58 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": "0.52 kg"
+    }
+   ]
+  },
+  {
+   "id": "de8",
+   "name": "SLA1.3-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "1.3"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "97 x 43 x 52 x 58 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de9",
+   "name": "SLA2.3-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "2.3"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "178 x 35 x 61 (67) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de10",
+   "name": "Landport NSALP12-2.3",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "2.3"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "178 x 35 x 61 (67) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de11",
+   "name": "VMF SLA2.9-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "SLA2.9-12_1-f0LNE89-.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "2.9 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F1"
+    },
+    {
+     "label": "Dimensions",
+     "value": "79 x 56 x 99 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "105 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "1.1 kg"
+    }
+   ]
+  },
+  {
+   "id": "de12",
+   "name": "SLA3.2-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "3.2"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "134 x 67 x 61 x 67 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de13",
+   "name": "SLA5-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "5"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "90 x 70 x 101 (107) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de14",
+   "name": "SLA7-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "7"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 94 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de15",
+   "name": "NSALP12-2.3",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "7"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 94 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de16",
+   "name": "Ecobat ELC12-7",
+   "brand": "Ecobat",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "ELC12-7-B8QglLly.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "7.2 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "faston F2"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 94 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "2.13 kg"
+    }
+   ]
+  },
+  {
+   "id": "de17",
+   "name": "SLA9-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "9"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 94 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de18",
+   "name": "NSALP12-9",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "9"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 94 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de19",
+   "name": "SLA10-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "10"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 65 x 111 (117) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de20",
+   "name": "SLA12-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 98 x 94.5 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de21",
+   "name": "NSALP12-12",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 98 x 94.5 (100) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de22",
+   "name": "Q-Batteries 12LS-12",
+   "brand": "Q-Batteries",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "q"
+   ],
+   "image": "12LS-12-Qr8DoZ1y.png",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "12 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "F2"
+    },
+    {
+     "label": "Dimensions",
+     "value": "151 x 98 x 95 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "100 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "3.6 kg"
+    }
+   ]
+  },
+  {
+   "id": "de23",
+   "name": "SLA20-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "SLA20-12-CsLqoBrC.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12 V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "20 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "m5"
+    },
+    {
+     "label": "Dimensions",
+     "value": "181 x 77 x 167 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "167 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "5.9 kg"
+    }
+   ]
+  },
+  {
+   "id": "de24",
+   "name": "Landport LP12-20",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "20"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "181 x 77 x 167 (167) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de25",
+   "name": "DC18-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "18"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "181 x 77 x 167 (167) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de26",
+   "name": "NSALP12-18",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "18"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "181 x 77 x 167 (167) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de27",
+   "name": "DC22-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "22"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "181 x 77 x 167 (167) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de28",
+   "name": "DC28-12S",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "28"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "166 x 125 x 175 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de29",
+   "name": "DC28-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "28"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "166 x 175 x 125 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de30",
+   "name": "EV12033",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "33"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "195 x 130 x 155 (168) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de31",
+   "name": "DC36-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "36"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "195 x 130 x 163 x 180 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de32",
+   "name": "Ecobat ECLC12-35",
+   "brand": "Ecobat",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable"
+   ],
+   "image": "ECLC12-35-CSSvG31u.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "35 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "M6"
+    },
+    {
+     "label": "Dimensions",
+     "value": "196 x 130 x 167 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "167 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "10.6 kg"
+    }
+   ]
+  },
+  {
+   "id": "de33",
+   "name": "DC42-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "42"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "198 x 166 x 171 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de34",
+   "name": "NSALP12-45",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "45"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "198 x 166 x 171 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de35",
+   "name": "Ecobat EDC12-40",
+   "brand": "Ecobat",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable"
+   ],
+   "image": "EDC12-40-BywJj6v1.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "45 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "M6"
+    },
+    {
+     "label": "Dimensions",
+     "value": "197 x 165 x 170 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "170 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "14.5 kg"
+    }
+   ]
+  },
+  {
+   "id": "de36",
+   "name": "DC60-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "60"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "229 x 138 x 210 x 235 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de37",
+   "name": "LPCG12-60",
+   "brand": "Landport",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "60"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "260 x 168 x 173 (179) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de38",
+   "name": "VMF DC85-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC85-12-D5MaDFQl.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "85 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "260 x 169 x 210 x 235 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de39",
+   "name": "VMF DC104-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC104-12-Dt3GJo84.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": "104 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "307 x 169 x 210 x 235 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de40",
+   "name": "DC125-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC125-12-CRxpWaqI.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "125"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "328 x 172 x 222 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "222 mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de41",
+   "name": "Ecobat EDC12-110",
+   "brand": "Ecobat",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "EDC12-110-C98U2dff.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "130 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "M8"
+    },
+    {
+     "label": "Dimensions",
+     "value": "328 x 172 x 217 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "222 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "33.5 kg"
+    }
+   ]
+  },
+  {
+   "id": "de42",
+   "name": "DC140-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC140-12-BtC3Ob-O.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "140"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "344 x 173 x 280 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "285 mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de43",
+   "name": "VMF DG200-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DG200-12-CGaBOoUU.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "200"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "522 x 240 x 223 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de44",
+   "name": "VMF DC210-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC210-12-D0wOMeww.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "210"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "522 x 240 x 219 (240) mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de45",
+   "name": "VMF DC280-12",
+   "brand": "VMF",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "DC280-12-DIUaE2P2.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V"
+    },
+    {
+     "label": "Technology",
+     "value": "AGM"
+    },
+    {
+     "label": "Capacity",
+     "value": "280 Ah"
+    },
+    {
+     "label": "Terminal",
+     "value": "M8"
+    },
+    {
+     "label": "Dimensions",
+     "value": "520 x 268 x 220 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": "225 mm"
+    },
+    {
+     "label": "Weight",
+     "value": "74 kg"
+    }
+   ]
+  },
+  {
+   "id": "de46",
+   "name": "6FSGCHC",
+   "brand": "Rollls",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6v 235Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "259x181x279 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de47",
+   "name": "8FSGCHC",
+   "brand": "Rollls",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "8v 180Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "259x181x279 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de48",
+   "name": "S105",
+   "brand": "Trojan",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "No_Image_Available2-BsAtvB5X.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "8V 170Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "264x181x276 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de49",
+   "name": "YTR2.7",
+   "brand": "Optima",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "YTR2.7-FbDaY87J.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V 38Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "237x129x227 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de50",
+   "name": "YTS2.1",
+   "brand": "Optima",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "YTS2.1-BhOdOurD.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "6V 55Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "254x90x203 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de51",
+   "name": "YTS2.7",
+   "brand": "Optima",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "YTS2.7-CAXfjsgO.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V 38Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "237x129x227 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  },
+  {
+   "id": "de52",
+   "name": "YTS4.2",
+   "brand": "Optima",
+   "keywords": [
+    "deep cycle",
+    "solar",
+    "rv",
+    "renewable",
+    "vmf"
+   ],
+   "image": "YTS4.2-CqBNdghf.webp",
+   "text": "",
+   "specs": [
+    {
+     "label": "Voltage",
+     "value": "12V 55Ah"
+    },
+    {
+     "label": "Technology",
+     "value": ""
+    },
+    {
+     "label": "Capacity",
+     "value": ""
+    },
+    {
+     "label": "Terminal",
+     "value": ""
+    },
+    {
+     "label": "Dimensions",
+     "value": "254x175x200 mm"
+    },
+    {
+     "label": "Total Height",
+     "value": " mm"
+    },
+    {
+     "label": "Weight",
+     "value": ""
+    }
+   ]
+  }
+ ]
+}
